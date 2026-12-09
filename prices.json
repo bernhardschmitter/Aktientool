@@ -1,6 +1,6 @@
 {
   "version": "V4.0.8-history",
-  "generatedAt": "2026-12-09T01:20:32.703Z",
+  "generatedAt": "2026-12-09T06:02:21.740Z",
   "source": "Automatisches EOD-Update via GitHub Action / Yahoo Finance mit Stooq-Fallback",
   "symbolsTotal": 144,
   "count": 143,
@@ -4061,7 +4061,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ADS.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:19:54.872Z",
+      "updatedAt": "2026-12-09T06:01:48.841Z",
       "fallbackPrice": 167.15
     },
     "AIR.DE": {
@@ -8118,7 +8118,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "AIR.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:19:55.148Z",
+      "updatedAt": "2026-12-09T06:01:49.077Z",
       "fallbackPrice": 177.76
     },
     "ALV.DE": {
@@ -12175,7 +12175,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ALV.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:19:55.432Z",
+      "updatedAt": "2026-12-09T06:01:49.302Z",
       "fallbackPrice": 380.9
     },
     "BAS.DE": {
@@ -16232,7 +16232,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "BAS.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:19:55.719Z",
+      "updatedAt": "2026-12-09T06:01:49.573Z",
       "fallbackPrice": 50.72
     },
     "BAYN.DE": {
@@ -20289,7 +20289,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "BAYN.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:19:56.015Z",
+      "updatedAt": "2026-12-09T06:01:49.826Z",
       "fallbackPrice": 37.84
     },
     "BEI.DE": {
@@ -24346,7 +24346,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "BEI.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:19:56.360Z",
+      "updatedAt": "2026-12-09T06:01:50.048Z",
       "fallbackPrice": 71.72
     },
     "BMW.DE": {
@@ -28403,17 +28403,17 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "BMW.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:19:56.645Z",
+      "updatedAt": "2026-12-09T06:01:50.367Z",
       "fallbackPrice": 75.94
     },
     "BNR": {
-      "date": "2026-12-07",
-      "open": 13.640000343322754,
-      "high": 13.819999694824219,
-      "low": 12.906000137329102,
-      "close": 13.819999694824219,
-      "volume": 1700,
-      "prevClose": 14.470000267028809,
+      "date": "2026-12-08",
+      "open": 13.0600004196167,
+      "high": 13.0600004196167,
+      "low": 13.0600004196167,
+      "close": 13.0600004196167,
+      "volume": 3700,
+      "prevClose": 13.819999694824219,
       "history": [
         {
           "date": "2024-12-09",
@@ -32414,13 +32414,21 @@
           "low": 12.906000137329102,
           "close": 13.819999694824219,
           "volume": 1700
+        },
+        {
+          "date": "2026-12-08",
+          "open": 13.0600004196167,
+          "high": 13.0600004196167,
+          "low": 13.0600004196167,
+          "close": 13.0600004196167,
+          "volume": 3700
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "BNR",
       "error": "",
-      "updatedAt": "2026-12-09T01:19:56.938Z",
+      "updatedAt": "2026-12-09T06:01:50.581Z",
       "fallbackPrice": 10.1
     },
     "CBK.DE": {
@@ -36477,17 +36485,17 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CBK.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:19:57.218Z",
+      "updatedAt": "2026-12-09T06:01:50.848Z",
       "fallbackPrice": 36.79
     },
     "CON": {
-      "date": "2026-12-07",
-      "open": 44.790000915527344,
-      "high": 45,
-      "low": 44.27000045776367,
-      "close": 44.540000915527344,
-      "volume": 1195200,
-      "prevClose": 44.47999954223633,
+      "date": "2026-12-08",
+      "open": 44.7599983215332,
+      "high": 44.78499984741211,
+      "low": 43.334999084472656,
+      "close": 43.68000030517578,
+      "volume": 677700,
+      "prevClose": 44.540000915527344,
       "history": [
         {
           "date": "2024-12-09",
@@ -40488,13 +40496,21 @@
           "low": 44.27000045776367,
           "close": 44.540000915527344,
           "volume": 1195200
+        },
+        {
+          "date": "2026-12-08",
+          "open": 44.7599983215332,
+          "high": 44.78499984741211,
+          "low": 43.334999084472656,
+          "close": 43.68000030517578,
+          "volume": 677700
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CON",
       "error": "",
-      "updatedAt": "2026-12-09T01:19:57.447Z",
+      "updatedAt": "2026-12-09T06:01:51.058Z",
       "fallbackPrice": 25.36
     },
     "1COV.DE": {
@@ -40655,16 +40671,16 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "1COV.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:19:57.740Z",
+      "updatedAt": "2026-12-09T06:01:51.256Z",
       "fallbackPrice": null
     },
     "DTG": {
       "date": "2026-12-08",
       "open": 14.399999618530273,
-      "high": 14.493300437927246,
-      "low": 14.220000267028809,
+      "high": 14.493000030517578,
+      "low": 14.210000038146973,
       "close": 14.40999984741211,
-      "volume": 122920,
+      "volume": 122900,
       "prevClose": 14.40999984741211,
       "history": [
         {
@@ -44670,17 +44686,17 @@
         {
           "date": "2026-12-08",
           "open": 14.399999618530273,
-          "high": 14.493300437927246,
-          "low": 14.220000267028809,
+          "high": 14.493000030517578,
+          "low": 14.210000038146973,
           "close": 14.40999984741211,
-          "volume": 122920
+          "volume": 122900
         }
       ],
       "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "DTG",
       "error": "",
-      "updatedAt": "2026-12-09T01:19:57.965Z",
+      "updatedAt": "2026-12-09T06:01:51.469Z",
       "fallbackPrice": 16.84
     },
     "DBK.DE": {
@@ -48737,7 +48753,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "DBK.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:19:58.244Z",
+      "updatedAt": "2026-12-09T06:01:51.717Z",
       "fallbackPrice": 28.4
     },
     "DB1.DE": {
@@ -52794,7 +52810,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "DB1.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:19:58.524Z",
+      "updatedAt": "2026-12-09T06:01:51.954Z",
       "fallbackPrice": 248.2
     },
     "DHL.DE": {
@@ -56851,7 +56867,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "DHL.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:19:58.860Z",
+      "updatedAt": "2026-12-09T06:01:52.204Z",
       "fallbackPrice": 51.28
     },
     "DTE.DE": {
@@ -60908,7 +60924,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "DTE.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:19:59.140Z",
+      "updatedAt": "2026-12-09T06:01:52.427Z",
       "fallbackPrice": 28.95
     },
     "EOAN.DE": {
@@ -64965,7 +64981,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "EOAN.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:19:59.420Z",
+      "updatedAt": "2026-12-09T06:01:52.669Z",
       "fallbackPrice": 17.99
     },
     "FME.DE": {
@@ -69022,7 +69038,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "FME.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:19:59.674Z",
+      "updatedAt": "2026-12-09T06:01:52.899Z",
       "fallbackPrice": 37.24
     },
     "FRE.DE": {
@@ -73079,7 +73095,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "FRE.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:19:59.949Z",
+      "updatedAt": "2026-12-09T06:01:53.134Z",
       "fallbackPrice": 36.71
     },
     "HNR1.DE": {
@@ -77136,7 +77152,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "HNR1.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:00.215Z",
+      "updatedAt": "2026-12-09T06:01:53.360Z",
       "fallbackPrice": 234.8
     },
     "HFG.DE": {
@@ -81193,7 +81209,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "HFG.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:00.471Z",
+      "updatedAt": "2026-12-09T06:01:53.638Z",
       "fallbackPrice": 4.401
     },
     "HEN3.DE": {
@@ -85250,7 +85266,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "HEN3.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:00.813Z",
+      "updatedAt": "2026-12-09T06:01:53.865Z",
       "fallbackPrice": 67.2
     },
     "IFX.DE": {
@@ -89307,7 +89323,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "IFX.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:01.166Z",
+      "updatedAt": "2026-12-09T06:01:54.103Z",
       "fallbackPrice": 80.11
     },
     "MBG.DE": {
@@ -93364,7 +93380,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "MBG.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:01.454Z",
+      "updatedAt": "2026-12-09T06:01:54.344Z",
       "fallbackPrice": 52.71
     },
     "MRK.DE": {
@@ -97421,7 +97437,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "MRK.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:01.703Z",
+      "updatedAt": "2026-12-09T06:01:54.571Z",
       "fallbackPrice": 129.95
     },
     "MTX.DE": {
@@ -101478,7 +101494,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "MTX.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:01.942Z",
+      "updatedAt": "2026-12-09T06:01:54.808Z",
       "fallbackPrice": 315.4
     },
     "MUV2.DE": {
@@ -105535,7 +105551,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "MUV2.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:02.203Z",
+      "updatedAt": "2026-12-09T06:01:55.056Z",
       "fallbackPrice": 456.8
     },
     "P911.DE": {
@@ -109592,7 +109608,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "P911.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:02.429Z",
+      "updatedAt": "2026-12-09T06:01:55.258Z",
       "fallbackPrice": 47.65
     },
     "PAH3.DE": {
@@ -113649,7 +113665,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "PAH3.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:02.701Z",
+      "updatedAt": "2026-12-09T06:01:55.477Z",
       "fallbackPrice": 32.67
     },
     "PUM.DE": {
@@ -117706,7 +117722,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "PUM.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:02.948Z",
+      "updatedAt": "2026-12-09T06:01:55.712Z",
       "fallbackPrice": 30
     },
     "QIA.DE": {
@@ -121763,7 +121779,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "QIA.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:03.181Z",
+      "updatedAt": "2026-12-09T06:01:55.976Z",
       "fallbackPrice": 31.51
     },
     "RHM.DE": {
@@ -125820,7 +125836,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "RHM.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:03.441Z",
+      "updatedAt": "2026-12-09T06:01:56.199Z",
       "fallbackPrice": 1284
     },
     "RWE.DE": {
@@ -129877,7 +129893,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "RWE.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:03.688Z",
+      "updatedAt": "2026-12-09T06:01:56.438Z",
       "fallbackPrice": 54.48
     },
     "SAP.DE": {
@@ -133934,7 +133950,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "SAP.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:04.009Z",
+      "updatedAt": "2026-12-09T06:01:56.762Z",
       "fallbackPrice": 151.6
     },
     "SRT3.DE": {
@@ -137991,7 +138007,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "SRT3.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:04.292Z",
+      "updatedAt": "2026-12-09T06:01:56.982Z",
       "fallbackPrice": 240
     },
     "SIE.DE": {
@@ -142048,7 +142064,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "SIE.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:04.570Z",
+      "updatedAt": "2026-12-09T06:01:57.236Z",
       "fallbackPrice": 271.65
     },
     "ENR.DE": {
@@ -146105,7 +146121,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ENR.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:04.829Z",
+      "updatedAt": "2026-12-09T06:01:57.447Z",
       "fallbackPrice": 166.76
     },
     "SHL.DE": {
@@ -150162,7 +150178,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "SHL.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:05.102Z",
+      "updatedAt": "2026-12-09T06:01:57.650Z",
       "fallbackPrice": 34.88
     },
     "SY1.DE": {
@@ -154219,7 +154235,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "SY1.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:05.489Z",
+      "updatedAt": "2026-12-09T06:01:57.874Z",
       "fallbackPrice": 81.08
     },
     "VOW3.DE": {
@@ -158276,7 +158292,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "VOW3.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:05.774Z",
+      "updatedAt": "2026-12-09T06:01:58.101Z",
       "fallbackPrice": 92.56
     },
     "VNA.DE": {
@@ -162333,7 +162349,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "VNA.DE",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:06.007Z",
+      "updatedAt": "2026-12-09T06:01:58.313Z",
       "fallbackPrice": 21.66
     },
     "TESG.SG": {
@@ -162366,17 +162382,17 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "TESG.SG",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:06.228Z",
+      "updatedAt": "2026-12-09T06:01:58.509Z",
       "fallbackPrice": 65.865
     },
     "ADBE": {
-      "date": "2026-12-07",
-      "open": 221.14999389648438,
-      "high": 227.2899932861328,
-      "low": 214.49000549316406,
-      "close": 214.91000366210938,
-      "volume": 4340700,
-      "prevClose": 218.60000610351562,
+      "date": "2026-12-08",
+      "open": 214.5399932861328,
+      "high": 221.58999633789062,
+      "low": 214,
+      "close": 220.5800018310547,
+      "volume": 3852200,
+      "prevClose": 214.91000366210938,
       "history": [
         {
           "date": "2024-12-09",
@@ -166377,23 +166393,31 @@
           "low": 214.49000549316406,
           "close": 214.91000366210938,
           "volume": 4340700
+        },
+        {
+          "date": "2026-12-08",
+          "open": 214.5399932861328,
+          "high": 221.58999633789062,
+          "low": 214,
+          "close": 220.5800018310547,
+          "volume": 3852200
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ADBE",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:06.514Z",
+      "updatedAt": "2026-12-09T06:01:58.717Z",
       "fallbackPrice": 241.44
     },
     "AMD": {
-      "date": "2026-12-07",
-      "open": 425.5199890136719,
-      "high": 431.9700012207031,
-      "low": 417.7200012207031,
-      "close": 428.69000244140625,
-      "volume": 22091100,
-      "prevClose": 451.1400146484375,
+      "date": "2026-12-08",
+      "open": 433.2799987792969,
+      "high": 433.5899963378906,
+      "low": 414.67999267578125,
+      "close": 418.9599914550781,
+      "volume": 19632300,
+      "prevClose": 428.69000244140625,
       "history": [
         {
           "date": "2024-12-09",
@@ -170394,23 +170418,31 @@
           "low": 417.7200012207031,
           "close": 428.69000244140625,
           "volume": 22091100
+        },
+        {
+          "date": "2026-12-08",
+          "open": 433.2799987792969,
+          "high": 433.5899963378906,
+          "low": 414.67999267578125,
+          "close": 418.9599914550781,
+          "volume": 19632300
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "AMD",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:06.741Z",
+      "updatedAt": "2026-12-09T06:01:58.914Z",
       "fallbackPrice": 518.09
     },
     "ABNB": {
-      "date": "2026-12-07",
-      "open": 180.9199981689453,
-      "high": 187.0500030517578,
-      "low": 180.9199981689453,
-      "close": 184.17999267578125,
-      "volume": 4078500,
-      "prevClose": 180.4600067138672,
+      "date": "2026-12-08",
+      "open": 184.92999267578125,
+      "high": 187.41000366210938,
+      "low": 183.57000732421875,
+      "close": 185.75999450683594,
+      "volume": 2980300,
+      "prevClose": 184.17999267578125,
       "history": [
         {
           "date": "2024-12-09",
@@ -174411,23 +174443,31 @@
           "low": 180.9199981689453,
           "close": 184.17999267578125,
           "volume": 4078500
+        },
+        {
+          "date": "2026-12-08",
+          "open": 184.92999267578125,
+          "high": 187.41000366210938,
+          "low": 183.57000732421875,
+          "close": 185.75999450683594,
+          "volume": 2980300
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ABNB",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:07.113Z",
+      "updatedAt": "2026-12-09T06:01:59.117Z",
       "fallbackPrice": 134.5
     },
     "GOOGL": {
-      "date": "2026-12-07",
-      "open": 290.5199890136719,
-      "high": 291.760009765625,
-      "low": 286.739990234375,
-      "close": 287.75,
-      "volume": 25616800,
-      "prevClose": 285.3900146484375,
+      "date": "2026-12-08",
+      "open": 289.6199951171875,
+      "high": 290.3900146484375,
+      "low": 283.8699951171875,
+      "close": 284.54998779296875,
+      "volume": 32667400,
+      "prevClose": 287.75,
       "history": [
         {
           "date": "2024-12-09",
@@ -178428,23 +178468,31 @@
           "low": 286.739990234375,
           "close": 287.75,
           "volume": 25616800
+        },
+        {
+          "date": "2026-12-08",
+          "open": 289.6199951171875,
+          "high": 290.3900146484375,
+          "low": 283.8699951171875,
+          "close": 284.54998779296875,
+          "volume": 32667400
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "GOOGL",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:07.374Z",
+      "updatedAt": "2026-12-09T06:01:59.321Z",
       "fallbackPrice": 390.13
     },
     "GOOG": {
-      "date": "2026-12-07",
-      "open": 286.3500061035156,
-      "high": 287.6499938964844,
-      "low": 283.1000061035156,
-      "close": 283.9800109863281,
-      "volume": 17782400,
-      "prevClose": 281.75,
+      "date": "2026-12-08",
+      "open": 286.3900146484375,
+      "high": 286.3900146484375,
+      "low": 279.8399963378906,
+      "close": 280.05999755859375,
+      "volume": 18579400,
+      "prevClose": 283.9800109863281,
       "history": [
         {
           "date": "2024-12-09",
@@ -182445,23 +182493,31 @@
           "low": 283.1000061035156,
           "close": 283.9800109863281,
           "volume": 17782400
+        },
+        {
+          "date": "2026-12-08",
+          "open": 286.3900146484375,
+          "high": 286.3900146484375,
+          "low": 279.8399963378906,
+          "close": 280.05999755859375,
+          "volume": 18579400
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "GOOG",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:07.625Z",
+      "updatedAt": "2026-12-09T06:01:59.523Z",
       "fallbackPrice": 386.12
     },
     "AMZN": {
-      "date": "2026-12-07",
-      "open": 255.8300018310547,
-      "high": 257.8500061035156,
-      "low": 254.14999389648438,
-      "close": 255.25999450683594,
-      "volume": 30139500,
-      "prevClose": 254.52000427246094,
+      "date": "2026-12-08",
+      "open": 256.8500061035156,
+      "high": 261.55999755859375,
+      "low": 255.66000366210938,
+      "close": 259.42999267578125,
+      "volume": 30928700,
+      "prevClose": 255.25999450683594,
       "history": [
         {
           "date": "2024-12-09",
@@ -186462,23 +186518,31 @@
           "low": 254.14999389648438,
           "close": 255.25999450683594,
           "volume": 30139500
+        },
+        {
+          "date": "2026-12-08",
+          "open": 256.8500061035156,
+          "high": 261.55999755859375,
+          "low": 255.66000366210938,
+          "close": 259.42999267578125,
+          "volume": 30928700
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "AMZN",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:07.918Z",
+      "updatedAt": "2026-12-09T06:01:59.722Z",
       "fallbackPrice": 274
     },
     "AEP": {
-      "date": "2026-12-07",
-      "open": 129.67999267578125,
-      "high": 130.1300048828125,
-      "low": 127.52999877929688,
-      "close": 128.36000061035156,
-      "volume": 3088700,
-      "prevClose": 129.67999267578125,
+      "date": "2026-12-08",
+      "open": 127.41999816894531,
+      "high": 128.1699981689453,
+      "low": 125.8499984741211,
+      "close": 126.19000244140625,
+      "volume": 2479500,
+      "prevClose": 128.36000061035156,
       "history": [
         {
           "date": "2024-12-09",
@@ -190479,23 +190543,31 @@
           "low": 127.52999877929688,
           "close": 128.36000061035156,
           "volume": 3088700
+        },
+        {
+          "date": "2026-12-08",
+          "open": 127.41999816894531,
+          "high": 128.1699981689453,
+          "low": 125.8499984741211,
+          "close": 126.19000244140625,
+          "volume": 2479500
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "AEP",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:08.211Z",
+      "updatedAt": "2026-12-09T06:01:59.966Z",
       "fallbackPrice": 127.76
     },
     "AMGN": {
-      "date": "2026-12-07",
-      "open": 484.04998779296875,
-      "high": 487.5899963378906,
-      "low": 476.239990234375,
-      "close": 481.260009765625,
-      "volume": 2602700,
-      "prevClose": 485.3500061035156,
+      "date": "2026-12-08",
+      "open": 479.80999755859375,
+      "high": 484.04998779296875,
+      "low": 477.20001220703125,
+      "close": 481.1199951171875,
+      "volume": 1939700,
+      "prevClose": 481.260009765625,
       "history": [
         {
           "date": "2024-12-09",
@@ -194496,23 +194568,31 @@
           "low": 476.239990234375,
           "close": 481.260009765625,
           "volume": 2602700
+        },
+        {
+          "date": "2026-12-08",
+          "open": 479.80999755859375,
+          "high": 484.04998779296875,
+          "low": 477.20001220703125,
+          "close": 481.1199951171875,
+          "volume": 1939700
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "AMGN",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:08.482Z",
+      "updatedAt": "2026-12-09T06:02:00.181Z",
       "fallbackPrice": 336.48
     },
     "ADI": {
-      "date": "2026-12-07",
-      "open": 342.3800048828125,
-      "high": 343.5199890136719,
-      "low": 337.4599914550781,
-      "close": 339.260009765625,
-      "volume": 4000400,
-      "prevClose": 350.0899963378906,
+      "date": "2026-12-08",
+      "open": 342.5400085449219,
+      "high": 344.4200134277344,
+      "low": 336.8500061035156,
+      "close": 338.20001220703125,
+      "volume": 3475000,
+      "prevClose": 339.260009765625,
       "history": [
         {
           "date": "2024-12-09",
@@ -198513,23 +198593,31 @@
           "low": 337.4599914550781,
           "close": 339.260009765625,
           "volume": 4000400
+        },
+        {
+          "date": "2026-12-08",
+          "open": 342.5400085449219,
+          "high": 344.4200134277344,
+          "low": 336.8500061035156,
+          "close": 338.20001220703125,
+          "volume": 3475000
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ADI",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:08.742Z",
+      "updatedAt": "2026-12-09T06:02:00.411Z",
       "fallbackPrice": 419.01
     },
     "AAPL": {
-      "date": "2026-12-07",
-      "open": 348.8399963378906,
-      "high": 352.1600036621094,
-      "low": 345.3299865722656,
-      "close": 349.4599914550781,
-      "volume": 30014900,
-      "prevClose": 345.8699951171875,
+      "date": "2026-12-08",
+      "open": 350.6300048828125,
+      "high": 354.70001220703125,
+      "low": 348.1600036621094,
+      "close": 354.04998779296875,
+      "volume": 38035600,
+      "prevClose": 349.4599914550781,
       "history": [
         {
           "date": "2024-12-09",
@@ -202530,23 +202618,31 @@
           "low": 345.3299865722656,
           "close": 349.4599914550781,
           "volume": 30014900
+        },
+        {
+          "date": "2026-12-08",
+          "open": 350.6300048828125,
+          "high": 354.70001220703125,
+          "low": 348.1600036621094,
+          "close": 354.04998779296875,
+          "volume": 38035600
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "AAPL",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:09.039Z",
+      "updatedAt": "2026-12-09T06:02:00.647Z",
       "fallbackPrice": 312.51
     },
     "AMAT": {
-      "date": "2026-12-07",
-      "open": 310.94000244140625,
-      "high": 314.8599853515625,
-      "low": 304.0299987792969,
-      "close": 312.05999755859375,
-      "volume": 6356500,
-      "prevClose": 321.6000061035156,
+      "date": "2026-12-08",
+      "open": 318.1099853515625,
+      "high": 323.7900085449219,
+      "low": 312.7099914550781,
+      "close": 316.3800048828125,
+      "volume": 5025200,
+      "prevClose": 312.05999755859375,
       "history": [
         {
           "date": "2024-12-09",
@@ -206547,23 +206643,31 @@
           "low": 304.0299987792969,
           "close": 312.05999755859375,
           "volume": 6356500
+        },
+        {
+          "date": "2026-12-08",
+          "open": 318.1099853515625,
+          "high": 323.7900085449219,
+          "low": 312.7099914550781,
+          "close": 316.3800048828125,
+          "volume": 5025200
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "AMAT",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:09.326Z",
+      "updatedAt": "2026-12-09T06:02:00.865Z",
       "fallbackPrice": 449.68
     },
     "APP": {
-      "date": "2026-12-07",
-      "open": 384.6000061035156,
-      "high": 412.70001220703125,
-      "low": 383.5350036621094,
-      "close": 389.0400085449219,
-      "volume": 6985800,
-      "prevClose": 387.489990234375,
+      "date": "2026-12-08",
+      "open": 396,
+      "high": 436.3009948730469,
+      "low": 386.5,
+      "close": 433.3800048828125,
+      "volume": 10685400,
+      "prevClose": 389.0400085449219,
       "history": [
         {
           "date": "2024-12-09",
@@ -210564,23 +210668,31 @@
           "low": 383.5350036621094,
           "close": 389.0400085449219,
           "volume": 6985800
+        },
+        {
+          "date": "2026-12-08",
+          "open": 396,
+          "high": 436.3009948730469,
+          "low": 386.5,
+          "close": 433.3800048828125,
+          "volume": 10685400
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "APP",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:09.553Z",
+      "updatedAt": "2026-12-09T06:02:01.091Z",
       "fallbackPrice": 599.89
     },
     "ARM": {
-      "date": "2026-12-07",
-      "open": 154.49000549316406,
-      "high": 156.73899841308594,
-      "low": 150.3300018310547,
-      "close": 153.85000610351562,
-      "volume": 4912000,
-      "prevClose": 161.38999938964844,
+      "date": "2026-12-08",
+      "open": 155.52999877929688,
+      "high": 156,
+      "low": 148.6999969482422,
+      "close": 153.42999267578125,
+      "volume": 4043000,
+      "prevClose": 153.85000610351562,
       "history": [
         {
           "date": "2024-12-09",
@@ -214581,23 +214693,31 @@
           "low": 150.3300018310547,
           "close": 153.85000610351562,
           "volume": 4912000
+        },
+        {
+          "date": "2026-12-08",
+          "open": 155.52999877929688,
+          "high": 156,
+          "low": 148.6999969482422,
+          "close": 153.42999267578125,
+          "volume": 4043000
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ARM",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:09.803Z",
+      "updatedAt": "2026-12-09T06:02:01.320Z",
       "fallbackPrice": 335.27
     },
     "ASML": {
-      "date": "2026-12-07",
-      "open": 1318.5,
-      "high": 1336.8699951171875,
-      "low": 1305.1600341796875,
-      "close": 1333.5699462890625,
-      "volume": 2046400,
-      "prevClose": 1323.3499755859375,
+      "date": "2026-12-08",
+      "open": 1346.239990234375,
+      "high": 1353.5999755859375,
+      "low": 1324.06005859375,
+      "close": 1329.5699462890625,
+      "volume": 1354800,
+      "prevClose": 1333.5699462890625,
       "history": [
         {
           "date": "2024-12-09",
@@ -218598,23 +218718,31 @@
           "low": 1305.1600341796875,
           "close": 1333.5699462890625,
           "volume": 2046400
+        },
+        {
+          "date": "2026-12-08",
+          "open": 1346.239990234375,
+          "high": 1353.5999755859375,
+          "low": 1324.06005859375,
+          "close": 1329.5699462890625,
+          "volume": 1354800
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ASML",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:10.080Z",
+      "updatedAt": "2026-12-09T06:02:01.540Z",
       "fallbackPrice": 1605.77
     },
     "AZN": {
-      "date": "2026-12-07",
-      "open": 189.41000366210938,
-      "high": 189.86000061035156,
-      "low": 188.3800048828125,
-      "close": 189.3000030517578,
-      "volume": 1683500,
-      "prevClose": 189.1300048828125,
+      "date": "2026-12-08",
+      "open": 188.22999572753906,
+      "high": 189.32000732421875,
+      "low": 187.44000244140625,
+      "close": 188.16000366210938,
+      "volume": 1564900,
+      "prevClose": 189.3000030517578,
       "history": [
         {
           "date": "2024-12-09",
@@ -222615,23 +222743,31 @@
           "low": 188.3800048828125,
           "close": 189.3000030517578,
           "volume": 1683500
+        },
+        {
+          "date": "2026-12-08",
+          "open": 188.22999572753906,
+          "high": 189.32000732421875,
+          "low": 187.44000244140625,
+          "close": 188.16000366210938,
+          "volume": 1564900
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "AZN",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:10.359Z",
+      "updatedAt": "2026-12-09T06:02:01.797Z",
       "fallbackPrice": 185.33
     },
     "TEAM": {
-      "date": "2026-12-07",
-      "open": 138.35000610351562,
-      "high": 141.5,
-      "low": 132.9600067138672,
-      "close": 133.3699951171875,
-      "volume": 3434700,
-      "prevClose": 136.4499969482422,
+      "date": "2026-12-08",
+      "open": 133.52000427246094,
+      "high": 142.33999633789062,
+      "low": 133.52000427246094,
+      "close": 139.52999877929688,
+      "volume": 2294500,
+      "prevClose": 133.3699951171875,
       "history": [
         {
           "date": "2024-12-09",
@@ -226632,23 +226768,31 @@
           "low": 132.9600067138672,
           "close": 133.3699951171875,
           "volume": 3434700
+        },
+        {
+          "date": "2026-12-08",
+          "open": 133.52000427246094,
+          "high": 142.33999633789062,
+          "low": 133.52000427246094,
+          "close": 139.52999877929688,
+          "volume": 2294500
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "TEAM",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:10.615Z",
+      "updatedAt": "2026-12-09T06:02:01.997Z",
       "fallbackPrice": 93.29
     },
     "ADSK": {
-      "date": "2026-12-07",
-      "open": 246.10000610351562,
-      "high": 249.17999267578125,
-      "low": 236.6300048828125,
-      "close": 237.82000732421875,
-      "volume": 1509500,
-      "prevClose": 241.85000610351562,
+      "date": "2026-12-08",
+      "open": 236.58999633789062,
+      "high": 243.77000427246094,
+      "low": 236.25,
+      "close": 240.10000610351562,
+      "volume": 1342500,
+      "prevClose": 237.82000732421875,
       "history": [
         {
           "date": "2024-12-09",
@@ -230649,23 +230793,31 @@
           "low": 236.6300048828125,
           "close": 237.82000732421875,
           "volume": 1509500
+        },
+        {
+          "date": "2026-12-08",
+          "open": 236.58999633789062,
+          "high": 243.77000427246094,
+          "low": 236.25,
+          "close": 240.10000610351562,
+          "volume": 1342500
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ADSK",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:10.849Z",
+      "updatedAt": "2026-12-09T06:02:02.238Z",
       "fallbackPrice": 240.95
     },
     "ADP": {
-      "date": "2026-12-07",
-      "open": 324.489990234375,
-      "high": 327.2200012207031,
-      "low": 319.6300048828125,
-      "close": 320.55999755859375,
-      "volume": 1951600,
-      "prevClose": 320.05999755859375,
+      "date": "2026-12-08",
+      "open": 320.510009765625,
+      "high": 323.6199951171875,
+      "low": 320.30999755859375,
+      "close": 321.7099914550781,
+      "volume": 1355600,
+      "prevClose": 320.55999755859375,
       "history": [
         {
           "date": "2024-12-09",
@@ -234666,23 +234818,31 @@
           "low": 319.6300048828125,
           "close": 320.55999755859375,
           "volume": 1951600
+        },
+        {
+          "date": "2026-12-08",
+          "open": 320.510009765625,
+          "high": 323.6199951171875,
+          "low": 320.30999755859375,
+          "close": 321.7099914550781,
+          "volume": 1355600
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ADP",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:11.130Z",
+      "updatedAt": "2026-12-09T06:02:02.465Z",
       "fallbackPrice": 219.86
     },
     "AXON": {
-      "date": "2026-12-07",
-      "open": 367.05999755859375,
-      "high": 385.7300109863281,
-      "low": 367,
-      "close": 380.4700012207031,
-      "volume": 1391100,
-      "prevClose": 367.1400146484375,
+      "date": "2026-12-08",
+      "open": 384.20001220703125,
+      "high": 400.7699890136719,
+      "low": 381.010009765625,
+      "close": 397.4200134277344,
+      "volume": 2070000,
+      "prevClose": 380.4700012207031,
       "history": [
         {
           "date": "2024-12-09",
@@ -238683,23 +238843,31 @@
           "low": 367,
           "close": 380.4700012207031,
           "volume": 1391100
+        },
+        {
+          "date": "2026-12-08",
+          "open": 384.20001220703125,
+          "high": 400.7699890136719,
+          "low": 381.010009765625,
+          "close": 397.4200134277344,
+          "volume": 2070000
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "AXON",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:11.351Z",
+      "updatedAt": "2026-12-09T06:02:02.732Z",
       "fallbackPrice": 439.32
     },
     "BKR": {
-      "date": "2026-12-07",
-      "open": 48.72999954223633,
-      "high": 49.380001068115234,
-      "low": 47.45000076293945,
-      "close": 47.68000030517578,
-      "volume": 5300300,
-      "prevClose": 48.90999984741211,
+      "date": "2026-12-08",
+      "open": 47.970001220703125,
+      "high": 48.310001373291016,
+      "low": 47.349998474121094,
+      "close": 48.15999984741211,
+      "volume": 4447000,
+      "prevClose": 47.68000030517578,
       "history": [
         {
           "date": "2024-12-09",
@@ -242700,23 +242868,31 @@
           "low": 47.45000076293945,
           "close": 47.68000030517578,
           "volume": 5300300
+        },
+        {
+          "date": "2026-12-08",
+          "open": 47.970001220703125,
+          "high": 48.310001373291016,
+          "low": 47.349998474121094,
+          "close": 48.15999984741211,
+          "volume": 4447000
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "BKR",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:11.632Z",
+      "updatedAt": "2026-12-09T06:02:02.977Z",
       "fallbackPrice": 64.71
     },
     "BIB": {
-      "date": "2026-12-07",
-      "open": 65.44000244140625,
-      "high": 65.9000015258789,
-      "low": 64.33999633789062,
-      "close": 65.62999725341797,
-      "volume": 22700,
-      "prevClose": 67.08000183105469,
+      "date": "2026-12-08",
+      "open": 65.97000122070312,
+      "high": 65.97000122070312,
+      "low": 63.849998474121094,
+      "close": 64.22000122070312,
+      "volume": 8200,
+      "prevClose": 65.62999725341797,
       "history": [
         {
           "date": "2024-12-09",
@@ -246717,23 +246893,31 @@
           "low": 64.33999633789062,
           "close": 65.62999725341797,
           "volume": 22700
+        },
+        {
+          "date": "2026-12-08",
+          "open": 65.97000122070312,
+          "high": 65.97000122070312,
+          "low": 63.849998474121094,
+          "close": 64.22000122070312,
+          "volume": 8200
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "BIB",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:11.869Z",
+      "updatedAt": "2026-12-09T06:02:03.190Z",
       "fallbackPrice": 84.84
     },
     "BKNG": {
-      "date": "2026-12-07",
-      "open": 152.55999755859375,
-      "high": 153.99000549316406,
-      "low": 148.25,
-      "close": 148.69000244140625,
-      "volume": 7169800,
-      "prevClose": 150.5,
+      "date": "2026-12-08",
+      "open": 149.22000122070312,
+      "high": 154.6300048828125,
+      "low": 148.85000610351562,
+      "close": 151.32000732421875,
+      "volume": 4425700,
+      "prevClose": 148.69000244140625,
       "history": [
         {
           "date": "2024-12-09",
@@ -250734,23 +250918,31 @@
           "low": 148.25,
           "close": 148.69000244140625,
           "volume": 7169800
+        },
+        {
+          "date": "2026-12-08",
+          "open": 149.22000122070312,
+          "high": 154.6300048828125,
+          "low": 148.85000610351562,
+          "close": 151.32000732421875,
+          "volume": 4425700
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "BKNG",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:12.148Z",
+      "updatedAt": "2026-12-09T06:02:03.391Z",
       "fallbackPrice": 169.82
     },
     "AVGO": {
-      "date": "2026-12-07",
-      "open": 306.6300048828125,
-      "high": 311.5,
-      "low": 300.75,
-      "close": 310.2200012207031,
-      "volume": 22523600,
-      "prevClose": 317.17999267578125,
+      "date": "2026-12-08",
+      "open": 311.9100036621094,
+      "high": 315.1000061035156,
+      "low": 305.54998779296875,
+      "close": 312.0400085449219,
+      "volume": 24071900,
+      "prevClose": 310.2200012207031,
       "history": [
         {
           "date": "2024-12-09",
@@ -254751,23 +254943,31 @@
           "low": 300.75,
           "close": 310.2200012207031,
           "volume": 22523600
+        },
+        {
+          "date": "2026-12-08",
+          "open": 311.9100036621094,
+          "high": 315.1000061035156,
+          "low": 305.54998779296875,
+          "close": 312.0400085449219,
+          "volume": 24071900
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "AVGO",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:12.387Z",
+      "updatedAt": "2026-12-09T06:02:03.600Z",
       "fallbackPrice": 426.58
     },
     "CDNS": {
-      "date": "2026-12-07",
-      "open": 289.1499938964844,
-      "high": 293.92999267578125,
-      "low": 285.54998779296875,
-      "close": 290.1400146484375,
-      "volume": 2365400,
-      "prevClose": 292.6199951171875,
+      "date": "2026-12-08",
+      "open": 291.75,
+      "high": 307.2300109863281,
+      "low": 290.1400146484375,
+      "close": 307,
+      "volume": 2739500,
+      "prevClose": 290.1400146484375,
       "history": [
         {
           "date": "2024-12-09",
@@ -258768,23 +258968,31 @@
           "low": 285.54998779296875,
           "close": 290.1400146484375,
           "volume": 2365400
+        },
+        {
+          "date": "2026-12-08",
+          "open": 291.75,
+          "high": 307.2300109863281,
+          "low": 290.1400146484375,
+          "close": 307,
+          "volume": 2739500
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CDNS",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:12.631Z",
+      "updatedAt": "2026-12-09T06:02:03.800Z",
       "fallbackPrice": 373.85
     },
     "CDW": {
-      "date": "2026-12-07",
-      "open": 184.13999938964844,
-      "high": 187.7100067138672,
-      "low": 182.63999938964844,
-      "close": 184.0399932861328,
-      "volume": 1417400,
-      "prevClose": 183.99000549316406,
+      "date": "2026-12-08",
+      "open": 186.5,
+      "high": 187.25,
+      "low": 183.11000061035156,
+      "close": 184.1699981689453,
+      "volume": 1244100,
+      "prevClose": 184.0399932861328,
       "history": [
         {
           "date": "2024-12-09",
@@ -262785,23 +262993,31 @@
           "low": 182.63999938964844,
           "close": 184.0399932861328,
           "volume": 1417400
+        },
+        {
+          "date": "2026-12-08",
+          "open": 186.5,
+          "high": 187.25,
+          "low": 183.11000061035156,
+          "close": 184.1699981689453,
+          "volume": 1244100
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CDW",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:12.862Z",
+      "updatedAt": "2026-12-09T06:02:04.009Z",
       "fallbackPrice": 116.16
     },
     "CHTR": {
-      "date": "2026-12-07",
-      "open": 150.61000061035156,
-      "high": 161.6699981689453,
-      "low": 146.9600067138672,
-      "close": 160.02000427246094,
-      "volume": 4457900,
-      "prevClose": 150.2899932861328,
+      "date": "2026-12-08",
+      "open": 167.38999938964844,
+      "high": 184,
+      "low": 166.6699981689453,
+      "close": 178.38999938964844,
+      "volume": 5883100,
+      "prevClose": 160.02000427246094,
       "history": [
         {
           "date": "2024-12-09",
@@ -266802,23 +267018,31 @@
           "low": 146.9600067138672,
           "close": 160.02000427246094,
           "volume": 4457900
+        },
+        {
+          "date": "2026-12-08",
+          "open": 167.38999938964844,
+          "high": 184,
+          "low": 166.6699981689453,
+          "close": 178.38999938964844,
+          "volume": 5883100
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CHTR",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:13.109Z",
+      "updatedAt": "2026-12-09T06:02:04.219Z",
       "fallbackPrice": 147.26
     },
     "CTAS": {
-      "date": "2026-12-07",
-      "open": 224.86000061035156,
-      "high": 225.19000244140625,
-      "low": 219.35000610351562,
-      "close": 220.13999938964844,
-      "volume": 2784900,
-      "prevClose": 222.3800048828125,
+      "date": "2026-12-08",
+      "open": 220.1300048828125,
+      "high": 221.9499969482422,
+      "low": 219.67999267578125,
+      "close": 221.75,
+      "volume": 1657300,
+      "prevClose": 220.13999938964844,
       "history": [
         {
           "date": "2024-12-09",
@@ -270819,23 +271043,31 @@
           "low": 219.35000610351562,
           "close": 220.13999938964844,
           "volume": 2784900
+        },
+        {
+          "date": "2026-12-08",
+          "open": 220.1300048828125,
+          "high": 221.9499969482422,
+          "low": 219.67999267578125,
+          "close": 221.75,
+          "volume": 1657300
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CTAS",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:13.364Z",
+      "updatedAt": "2026-12-09T06:02:04.539Z",
       "fallbackPrice": 173.06
     },
     "CSCO": {
-      "date": "2026-12-07",
-      "open": 108.86000061035156,
-      "high": 114.06999969482422,
-      "low": 108.61000061035156,
-      "close": 110.63999938964844,
-      "volume": 24660500,
-      "prevClose": 109.45999908447266,
+      "date": "2026-12-08",
+      "open": 111.9800033569336,
+      "high": 119.62000274658203,
+      "low": 111.69999694824219,
+      "close": 117.01000213623047,
+      "volume": 34006900,
+      "prevClose": 110.63999938964844,
       "history": [
         {
           "date": "2024-12-09",
@@ -274836,23 +275068,31 @@
           "low": 108.61000061035156,
           "close": 110.63999938964844,
           "volume": 24660500
+        },
+        {
+          "date": "2026-12-08",
+          "open": 111.9800033569336,
+          "high": 119.62000274658203,
+          "low": 111.69999694824219,
+          "close": 117.01000213623047,
+          "volume": 34006900
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CSCO",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:13.634Z",
+      "updatedAt": "2026-12-09T06:02:04.778Z",
       "fallbackPrice": 118.64
     },
     "CCEP": {
-      "date": "2026-12-07",
-      "open": 122.61000061035156,
-      "high": 122.61000061035156,
-      "low": 121.0199966430664,
-      "close": 122.20999908447266,
-      "volume": 1510800,
-      "prevClose": 121.01000213623047,
+      "date": "2026-12-08",
+      "open": 121.33999633789062,
+      "high": 122.86000061035156,
+      "low": 120.4800033569336,
+      "close": 122.38999938964844,
+      "volume": 1872400,
+      "prevClose": 122.20999908447266,
       "history": [
         {
           "date": "2024-12-09",
@@ -278853,23 +279093,31 @@
           "low": 121.0199966430664,
           "close": 122.20999908447266,
           "volume": 1510800
+        },
+        {
+          "date": "2026-12-08",
+          "open": 121.33999633789062,
+          "high": 122.86000061035156,
+          "low": 120.4800033569336,
+          "close": 122.38999938964844,
+          "volume": 1872400
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CCEP",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:13.925Z",
+      "updatedAt": "2026-12-09T06:02:05.034Z",
       "fallbackPrice": 92.29
     },
     "CTSH": {
-      "date": "2026-12-07",
-      "open": 67.58000183105469,
-      "high": 67.58000183105469,
-      "low": 63.810001373291016,
-      "close": 63.880001068115234,
-      "volume": 4413500,
-      "prevClose": 66.0199966430664,
+      "date": "2026-12-08",
+      "open": 63.689998626708984,
+      "high": 65.4800033569336,
+      "low": 63.459999084472656,
+      "close": 64.30000305175781,
+      "volume": 4272900,
+      "prevClose": 63.880001068115234,
       "history": [
         {
           "date": "2024-12-09",
@@ -282870,23 +283118,31 @@
           "low": 63.810001373291016,
           "close": 63.880001068115234,
           "volume": 4413500
+        },
+        {
+          "date": "2026-12-08",
+          "open": 63.689998626708984,
+          "high": 65.4800033569336,
+          "low": 63.459999084472656,
+          "close": 64.30000305175781,
+          "volume": 4272900
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CTSH",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:14.184Z",
+      "updatedAt": "2026-12-09T06:02:05.246Z",
       "fallbackPrice": 53.85
     },
     "CMCSA": {
-      "date": "2026-12-07",
-      "open": 24.760000228881836,
-      "high": 25.489999771118164,
-      "low": 24.360000610351562,
-      "close": 25.15999984741211,
-      "volume": 46060900,
-      "prevClose": 24.450000762939453,
+      "date": "2026-12-08",
+      "open": 26.190000534057617,
+      "high": 27.43000030517578,
+      "low": 26.1200008392334,
+      "close": 27.309999465942383,
+      "volume": 54082800,
+      "prevClose": 25.15999984741211,
       "history": [
         {
           "date": "2024-12-09",
@@ -286887,23 +287143,31 @@
           "low": 24.360000610351562,
           "close": 25.15999984741211,
           "volume": 46060900
+        },
+        {
+          "date": "2026-12-08",
+          "open": 26.190000534057617,
+          "high": 27.43000030517578,
+          "low": 26.1200008392334,
+          "close": 27.309999465942383,
+          "volume": 54082800
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CMCSA",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:14.465Z",
+      "updatedAt": "2026-12-09T06:02:05.516Z",
       "fallbackPrice": 25.16
     },
     "CEG": {
-      "date": "2026-12-07",
-      "open": 242.97000122070312,
-      "high": 244.77499389648438,
-      "low": 239.38999938964844,
-      "close": 243.22999572753906,
-      "volume": 2980900,
-      "prevClose": 248.0500030517578,
+      "date": "2026-12-08",
+      "open": 243.44000244140625,
+      "high": 245,
+      "low": 236.80999755859375,
+      "close": 240.1199951171875,
+      "volume": 2907500,
+      "prevClose": 243.22999572753906,
       "history": [
         {
           "date": "2024-12-09",
@@ -290904,23 +291168,31 @@
           "low": 239.38999938964844,
           "close": 243.22999572753906,
           "volume": 2980900
+        },
+        {
+          "date": "2026-12-08",
+          "open": 243.44000244140625,
+          "high": 245,
+          "low": 236.80999755859375,
+          "close": 240.1199951171875,
+          "volume": 2907500
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CEG",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:14.733Z",
+      "updatedAt": "2026-12-09T06:02:05.726Z",
       "fallbackPrice": 286.31
     },
     "CPRT": {
-      "date": "2026-12-07",
-      "open": 28.610000610351562,
-      "high": 29.59000015258789,
-      "low": 28.5,
-      "close": 28.610000610351562,
-      "volume": 13217000,
-      "prevClose": 28.3799991607666,
+      "date": "2026-12-08",
+      "open": 28.540000915527344,
+      "high": 29.790000915527344,
+      "low": 28.510000228881836,
+      "close": 29.68000030517578,
+      "volume": 10846300,
+      "prevClose": 28.610000610351562,
       "history": [
         {
           "date": "2024-12-09",
@@ -294921,23 +295193,31 @@
           "low": 28.5,
           "close": 28.610000610351562,
           "volume": 13217000
+        },
+        {
+          "date": "2026-12-08",
+          "open": 28.540000915527344,
+          "high": 29.790000915527344,
+          "low": 28.510000228881836,
+          "close": 29.68000030517578,
+          "volume": 10846300
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CPRT",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:14.991Z",
+      "updatedAt": "2026-12-09T06:02:05.930Z",
       "fallbackPrice": 33.28
     },
     "CSGP": {
-      "date": "2026-12-07",
-      "open": 34.130001068115234,
-      "high": 34.380001068115234,
-      "low": 33.220001220703125,
-      "close": 33.2400016784668,
-      "volume": 3956000,
-      "prevClose": 33.43000030517578,
+      "date": "2026-12-08",
+      "open": 33.52000045776367,
+      "high": 34.95000076293945,
+      "low": 33.38999938964844,
+      "close": 34.59000015258789,
+      "volume": 3673800,
+      "prevClose": 33.2400016784668,
       "history": [
         {
           "date": "2024-12-09",
@@ -298938,23 +299218,31 @@
           "low": 33.220001220703125,
           "close": 33.2400016784668,
           "volume": 3956000
+        },
+        {
+          "date": "2026-12-08",
+          "open": 33.52000045776367,
+          "high": 34.95000076293945,
+          "low": 33.38999938964844,
+          "close": 34.59000015258789,
+          "volume": 3673800
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CSGP",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:15.249Z",
+      "updatedAt": "2026-12-09T06:02:06.129Z",
       "fallbackPrice": 32.3
     },
     "COST": {
-      "date": "2026-12-07",
-      "open": 1118,
-      "high": 1118,
-      "low": 1094.6500244140625,
-      "close": 1096.72998046875,
-      "volume": 1773000,
-      "prevClose": 1105.0400390625,
+      "date": "2026-12-08",
+      "open": 1092.780029296875,
+      "high": 1094.989990234375,
+      "low": 1082.8199462890625,
+      "close": 1085.8599853515625,
+      "volume": 1578200,
+      "prevClose": 1096.72998046875,
       "history": [
         {
           "date": "2024-12-09",
@@ -302955,23 +303243,31 @@
           "low": 1094.6500244140625,
           "close": 1096.72998046875,
           "volume": 1773000
+        },
+        {
+          "date": "2026-12-08",
+          "open": 1092.780029296875,
+          "high": 1094.989990234375,
+          "low": 1082.8199462890625,
+          "close": 1085.8599853515625,
+          "volume": 1578200
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "COST",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:15.526Z",
+      "updatedAt": "2026-12-09T06:02:06.356Z",
       "fallbackPrice": 995.2
     },
     "CRWD": {
-      "date": "2026-12-07",
-      "open": 268.1449890136719,
-      "high": 268.6099853515625,
-      "low": 243.5,
-      "close": 245.47000122070312,
-      "volume": 13757000,
-      "prevClose": 267.30999755859375,
+      "date": "2026-12-08",
+      "open": 247.69000244140625,
+      "high": 264.0799865722656,
+      "low": 246.73199462890625,
+      "close": 257.2300109863281,
+      "volume": 13463600,
+      "prevClose": 245.47000122070312,
       "history": [
         {
           "date": "2024-12-09",
@@ -306972,23 +307268,31 @@
           "low": 243.5,
           "close": 245.47000122070312,
           "volume": 13757000
+        },
+        {
+          "date": "2026-12-08",
+          "open": 247.69000244140625,
+          "high": 264.0799865722656,
+          "low": 246.73199462890625,
+          "close": 257.2300109863281,
+          "volume": 13463600
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CRWD",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:15.748Z",
+      "updatedAt": "2026-12-09T06:02:06.604Z",
       "fallbackPrice": 671
     },
     "CSX": {
-      "date": "2026-12-07",
-      "open": 52.54999923706055,
-      "high": 52.54999923706055,
-      "low": 51.61000061035156,
-      "close": 51.68000030517578,
-      "volume": 7156400,
-      "prevClose": 52.36000061035156,
+      "date": "2026-12-08",
+      "open": 51.689998626708984,
+      "high": 51.689998626708984,
+      "low": 50.099998474121094,
+      "close": 50.779998779296875,
+      "volume": 10654500,
+      "prevClose": 51.68000030517578,
       "history": [
         {
           "date": "2024-12-09",
@@ -310989,23 +311293,31 @@
           "low": 51.61000061035156,
           "close": 51.68000030517578,
           "volume": 7156400
+        },
+        {
+          "date": "2026-12-08",
+          "open": 51.689998626708984,
+          "high": 51.689998626708984,
+          "low": 50.099998474121094,
+          "close": 50.779998779296875,
+          "volume": 10654500
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CSX",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:16.029Z",
+      "updatedAt": "2026-12-09T06:02:06.841Z",
       "fallbackPrice": 45.81
     },
     "DDOG": {
-      "date": "2026-12-07",
-      "open": 184,
-      "high": 185,
-      "low": 173.99000549316406,
-      "close": 174.63999938964844,
-      "volume": 5285900,
-      "prevClose": 186.5399932861328,
+      "date": "2026-12-08",
+      "open": 175,
+      "high": 195.22000122070312,
+      "low": 175,
+      "close": 188.8800048828125,
+      "volume": 7016500,
+      "prevClose": 174.63999938964844,
       "history": [
         {
           "date": "2024-12-09",
@@ -315006,23 +315318,31 @@
           "low": 173.99000549316406,
           "close": 174.63999938964844,
           "volume": 5285900
+        },
+        {
+          "date": "2026-12-08",
+          "open": 175,
+          "high": 195.22000122070312,
+          "low": 175,
+          "close": 188.8800048828125,
+          "volume": 7016500
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "DDOG",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:16.290Z",
+      "updatedAt": "2026-12-09T06:02:07.052Z",
       "fallbackPrice": 225.24
     },
     "DXCM": {
-      "date": "2026-12-07",
-      "open": 71.73999786376953,
-      "high": 76.54000091552734,
-      "low": 70.66000366210938,
-      "close": 76.2300033569336,
-      "volume": 8187300,
-      "prevClose": 72.5199966430664,
+      "date": "2026-12-08",
+      "open": 75.87000274658203,
+      "high": 78.31999969482422,
+      "low": 75.58000183105469,
+      "close": 78.05000305175781,
+      "volume": 5697800,
+      "prevClose": 76.2300033569336,
       "history": [
         {
           "date": "2024-12-09",
@@ -319023,23 +319343,31 @@
           "low": 70.66000366210938,
           "close": 76.2300033569336,
           "volume": 8187300
+        },
+        {
+          "date": "2026-12-08",
+          "open": 75.87000274658203,
+          "high": 78.31999969482422,
+          "low": 75.58000183105469,
+          "close": 78.05000305175781,
+          "volume": 5697800
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "DXCM",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:16.577Z",
+      "updatedAt": "2026-12-09T06:02:07.248Z",
       "fallbackPrice": 72.34
     },
     "FANG": {
-      "date": "2026-12-07",
-      "open": 182.9600067138672,
-      "high": 184.82000732421875,
-      "low": 180.02000427246094,
-      "close": 180.1699981689453,
-      "volume": 1335600,
-      "prevClose": 182.3699951171875,
+      "date": "2026-12-08",
+      "open": 180.1699981689453,
+      "high": 182.1300048828125,
+      "low": 179.67999267578125,
+      "close": 181.08999633789062,
+      "volume": 1232700,
+      "prevClose": 180.1699981689453,
       "history": [
         {
           "date": "2024-12-09",
@@ -323040,23 +323368,31 @@
           "low": 180.02000427246094,
           "close": 180.1699981689453,
           "volume": 1335600
+        },
+        {
+          "date": "2026-12-08",
+          "open": 180.1699981689453,
+          "high": 182.1300048828125,
+          "low": 179.67999267578125,
+          "close": 181.08999633789062,
+          "volume": 1232700
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "FANG",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:16.844Z",
+      "updatedAt": "2026-12-09T06:02:07.484Z",
       "fallbackPrice": 194.14
     },
     "DASH": {
-      "date": "2026-12-07",
-      "open": 172.0500030517578,
-      "high": 181.77000427246094,
-      "low": 170.60000610351562,
-      "close": 180.58999633789062,
-      "volume": 4970100,
-      "prevClose": 171.38999938964844,
+      "date": "2026-12-08",
+      "open": 175.5,
+      "high": 176,
+      "low": 170,
+      "close": 174.0399932861328,
+      "volume": 6720600,
+      "prevClose": 180.58999633789062,
       "history": [
         {
           "date": "2024-12-09",
@@ -327057,13 +327393,21 @@
           "low": 170.60000610351562,
           "close": 180.58999633789062,
           "volume": 4970100
+        },
+        {
+          "date": "2026-12-08",
+          "open": 175.5,
+          "high": 176,
+          "low": 170,
+          "close": 174.0399932861328,
+          "volume": 6720600
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "DASH",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:17.110Z",
+      "updatedAt": "2026-12-09T06:02:07.684Z",
       "fallbackPrice": 156.7
     },
     "EA": {
@@ -327088,16 +327432,16 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "EA",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:17.398Z",
+      "updatedAt": "2026-12-09T06:02:07.877Z",
       "fallbackPrice": 201.15
     },
     "EXC": {
-      "date": "2026-12-07",
-      "open": 45.959999084472656,
-      "high": 46.290000915527344,
-      "low": 45.75,
-      "close": 45.959999084472656,
-      "volume": 5617700,
+      "date": "2026-12-08",
+      "open": 45.75,
+      "high": 45.869998931884766,
+      "low": 45.31999969482422,
+      "close": 45.349998474121094,
+      "volume": 6077800,
       "prevClose": 45.959999084472656,
       "history": [
         {
@@ -331099,23 +331443,31 @@
           "low": 45.75,
           "close": 45.959999084472656,
           "volume": 5617700
+        },
+        {
+          "date": "2026-12-08",
+          "open": 45.75,
+          "high": 45.869998931884766,
+          "low": 45.31999969482422,
+          "close": 45.349998474121094,
+          "volume": 6077800
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "EXC",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:17.699Z",
+      "updatedAt": "2026-12-09T06:02:08.120Z",
       "fallbackPrice": 45.58
     },
     "FAST": {
-      "date": "2026-12-07",
-      "open": 54.43000030517578,
-      "high": 54.52000045776367,
-      "low": 52.939998626708984,
-      "close": 53.040000915527344,
-      "volume": 6738400,
-      "prevClose": 54.33000183105469,
+      "date": "2026-12-08",
+      "open": 53.25,
+      "high": 53.310001373291016,
+      "low": 52.41999816894531,
+      "close": 52.88999938964844,
+      "volume": 4073900,
+      "prevClose": 53.040000915527344,
       "history": [
         {
           "date": "2024-12-09",
@@ -335116,23 +335468,31 @@
           "low": 52.939998626708984,
           "close": 53.040000915527344,
           "volume": 6738400
+        },
+        {
+          "date": "2026-12-08",
+          "open": 53.25,
+          "high": 53.310001373291016,
+          "low": 52.41999816894531,
+          "close": 52.88999938964844,
+          "volume": 4073900
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "FAST",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:17.970Z",
+      "updatedAt": "2026-12-09T06:02:08.343Z",
       "fallbackPrice": 44.76
     },
     "FTNT": {
-      "date": "2026-12-07",
-      "open": 179.89999389648438,
-      "high": 182,
-      "low": 166.85000610351562,
-      "close": 168.38999938964844,
-      "volume": 7910300,
-      "prevClose": 178.25,
+      "date": "2026-12-08",
+      "open": 169.8800048828125,
+      "high": 186.3699951171875,
+      "low": 169.8800048828125,
+      "close": 184.55999755859375,
+      "volume": 10632000,
+      "prevClose": 168.38999938964844,
       "history": [
         {
           "date": "2024-12-09",
@@ -339133,23 +339493,31 @@
           "low": 166.85000610351562,
           "close": 168.38999938964844,
           "volume": 7910300
+        },
+        {
+          "date": "2026-12-08",
+          "open": 169.8800048828125,
+          "high": 186.3699951171875,
+          "low": 169.8800048828125,
+          "close": 184.55999755859375,
+          "volume": 10632000
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "FTNT",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:18.187Z",
+      "updatedAt": "2026-12-09T06:02:08.542Z",
       "fallbackPrice": 129.7
     },
     "GEHC": {
-      "date": "2026-12-07",
-      "open": 85.23999786376953,
-      "high": 85.23999786376953,
-      "low": 83.2699966430664,
-      "close": 84.25,
-      "volume": 3707000,
-      "prevClose": 84.08999633789062,
+      "date": "2026-12-08",
+      "open": 84.19000244140625,
+      "high": 84.56999969482422,
+      "low": 82.67500305175781,
+      "close": 82.73999786376953,
+      "volume": 2527200,
+      "prevClose": 84.25,
       "history": [
         {
           "date": "2024-12-09",
@@ -343150,23 +343518,31 @@
           "low": 83.2699966430664,
           "close": 84.25,
           "volume": 3707000
+        },
+        {
+          "date": "2026-12-08",
+          "open": 84.19000244140625,
+          "high": 84.56999969482422,
+          "low": 82.67500305175781,
+          "close": 82.73999786376953,
+          "volume": 2527200
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "GEHC",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:18.410Z",
+      "updatedAt": "2026-12-09T06:02:08.769Z",
       "fallbackPrice": 62.86
     },
     "GILD": {
-      "date": "2026-12-07",
-      "open": 175.25999450683594,
-      "high": 175.8000030517578,
-      "low": 172.22000122070312,
-      "close": 173.35000610351562,
-      "volume": 7259700,
-      "prevClose": 174.9199981689453,
+      "date": "2026-12-08",
+      "open": 172.55999755859375,
+      "high": 174.27999877929688,
+      "low": 170.61000061035156,
+      "close": 171.72000122070312,
+      "volume": 11143800,
+      "prevClose": 173.35000610351562,
       "history": [
         {
           "date": "2024-12-09",
@@ -347167,23 +347543,31 @@
           "low": 172.22000122070312,
           "close": 173.35000610351562,
           "volume": 7259700
+        },
+        {
+          "date": "2026-12-08",
+          "open": 172.55999755859375,
+          "high": 174.27999877929688,
+          "low": 170.61000061035156,
+          "close": 171.72000122070312,
+          "volume": 11143800
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "GILD",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:18.638Z",
+      "updatedAt": "2026-12-09T06:02:09.000Z",
       "fallbackPrice": 136.22
     },
     "GFS": {
-      "date": "2026-12-07",
-      "open": 37.32500076293945,
-      "high": 37.439998626708984,
-      "low": 36.130001068115234,
-      "close": 36.38999938964844,
-      "volume": 3046500,
-      "prevClose": 38.59000015258789,
+      "date": "2026-12-08",
+      "open": 36.7599983215332,
+      "high": 37.474998474121094,
+      "low": 36.529998779296875,
+      "close": 37.290000915527344,
+      "volume": 4195000,
+      "prevClose": 36.38999938964844,
       "history": [
         {
           "date": "2024-12-09",
@@ -351184,23 +351568,31 @@
           "low": 36.130001068115234,
           "close": 36.38999938964844,
           "volume": 3046500
+        },
+        {
+          "date": "2026-12-08",
+          "open": 36.7599983215332,
+          "high": 37.474998474121094,
+          "low": 36.529998779296875,
+          "close": 37.290000915527344,
+          "volume": 4195000
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "GFS",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:18.871Z",
+      "updatedAt": "2026-12-09T06:02:09.201Z",
       "fallbackPrice": 80.63
     },
     "HON": {
-      "date": "2026-12-07",
-      "open": 232.5800018310547,
-      "high": 233.67999267578125,
-      "low": 229.49000549316406,
-      "close": 230.25,
-      "volume": 1494900,
-      "prevClose": 232.74000549316406,
+      "date": "2026-12-08",
+      "open": 230.39999389648438,
+      "high": 231.99000549316406,
+      "low": 228.42999267578125,
+      "close": 231.6999969482422,
+      "volume": 1658400,
+      "prevClose": 230.25,
       "history": [
         {
           "date": "2024-12-09",
@@ -355201,23 +355593,31 @@
           "low": 229.49000549316406,
           "close": 230.25,
           "volume": 1494900
+        },
+        {
+          "date": "2026-12-08",
+          "open": 230.39999389648438,
+          "high": 231.99000549316406,
+          "low": 228.42999267578125,
+          "close": 231.6999969482422,
+          "volume": 1658400
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "HON",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:19.182Z",
+      "updatedAt": "2026-12-09T06:02:09.465Z",
       "fallbackPrice": 233
     },
     "IDXX": {
-      "date": "2026-12-07",
-      "open": 725.5900268554688,
-      "high": 728.4299926757812,
-      "low": 715.989990234375,
-      "close": 718.3800048828125,
-      "volume": 456600,
-      "prevClose": 721.02001953125,
+      "date": "2026-12-08",
+      "open": 714.219970703125,
+      "high": 725.4400024414062,
+      "low": 714.219970703125,
+      "close": 722.3200073242188,
+      "volume": 452500,
+      "prevClose": 718.3800048828125,
       "history": [
         {
           "date": "2024-12-09",
@@ -359218,23 +359618,31 @@
           "low": 715.989990234375,
           "close": 718.3800048828125,
           "volume": 456600
+        },
+        {
+          "date": "2026-12-08",
+          "open": 714.219970703125,
+          "high": 725.4400024414062,
+          "low": 714.219970703125,
+          "close": 722.3200073242188,
+          "volume": 452500
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "IDXX",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:19.506Z",
+      "updatedAt": "2026-12-09T06:02:09.703Z",
       "fallbackPrice": 568.03
     },
     "INTC": {
-      "date": "2026-12-07",
-      "open": 55.97999954223633,
-      "high": 56.20000076293945,
-      "low": 54.36000061035156,
-      "close": 55.63999938964844,
-      "volume": 86220600,
-      "prevClose": 58.5099983215332,
+      "date": "2026-12-08",
+      "open": 56.16999816894531,
+      "high": 56.380001068115234,
+      "low": 54.08000183105469,
+      "close": 55.349998474121094,
+      "volume": 67272900,
+      "prevClose": 55.63999938964844,
       "history": [
         {
           "date": "2024-12-09",
@@ -363235,23 +363643,31 @@
           "low": 54.36000061035156,
           "close": 55.63999938964844,
           "volume": 86220600
+        },
+        {
+          "date": "2026-12-08",
+          "open": 56.16999816894531,
+          "high": 56.380001068115234,
+          "low": 54.08000183105469,
+          "close": 55.349998474121094,
+          "volume": 67272900
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "INTC",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:20.404Z",
+      "updatedAt": "2026-12-09T06:02:10.523Z",
       "fallbackPrice": 120.89
     },
     "INTU": {
-      "date": "2026-12-07",
-      "open": 283.6600036621094,
-      "high": 288.7699890136719,
-      "low": 272.8800048828125,
-      "close": 273.7699890136719,
-      "volume": 3921400,
-      "prevClose": 276.6499938964844,
+      "date": "2026-12-08",
+      "open": 275.0299987792969,
+      "high": 288.30999755859375,
+      "low": 274.9800109863281,
+      "close": 283,
+      "volume": 3058600,
+      "prevClose": 273.7699890136719,
       "history": [
         {
           "date": "2024-12-09",
@@ -367252,23 +367668,31 @@
           "low": 272.8800048828125,
           "close": 273.7699890136719,
           "volume": 3921400
+        },
+        {
+          "date": "2026-12-08",
+          "open": 275.0299987792969,
+          "high": 288.30999755859375,
+          "low": 274.9800109863281,
+          "close": 283,
+          "volume": 3058600
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "INTU",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:20.030Z",
+      "updatedAt": "2026-12-09T06:02:10.169Z",
       "fallbackPrice": 313
     },
     "ISRG": {
-      "date": "2026-12-07",
-      "open": 420.260009765625,
-      "high": 423.95001220703125,
-      "low": 414.8299865722656,
-      "close": 419.3299865722656,
-      "volume": 1551000,
-      "prevClose": 421.6300048828125,
+      "date": "2026-12-08",
+      "open": 419.0400085449219,
+      "high": 425.3699951171875,
+      "low": 417.1199951171875,
+      "close": 423.1700134277344,
+      "volume": 1287100,
+      "prevClose": 419.3299865722656,
       "history": [
         {
           "date": "2024-12-09",
@@ -371269,23 +371693,31 @@
           "low": 414.8299865722656,
           "close": 419.3299865722656,
           "volume": 1551000
+        },
+        {
+          "date": "2026-12-08",
+          "open": 419.0400085449219,
+          "high": 425.3699951171875,
+          "low": 417.1199951171875,
+          "close": 423.1700134277344,
+          "volume": 1287100
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ISRG",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:20.250Z",
+      "updatedAt": "2026-12-09T06:02:10.382Z",
       "fallbackPrice": 423.63
     },
     "KDP": {
-      "date": "2026-12-07",
-      "open": 35.529998779296875,
-      "high": 35.70000076293945,
-      "low": 34.720001220703125,
-      "close": 34.779998779296875,
-      "volume": 15913300,
-      "prevClose": 35.15999984741211,
+      "date": "2026-12-08",
+      "open": 34.689998626708984,
+      "high": 35.0099983215332,
+      "low": 34.34000015258789,
+      "close": 34.59000015258789,
+      "volume": 10993000,
+      "prevClose": 34.779998779296875,
       "history": [
         {
           "date": "2024-12-09",
@@ -375286,23 +375718,31 @@
           "low": 34.720001220703125,
           "close": 34.779998779296875,
           "volume": 15913300
+        },
+        {
+          "date": "2026-12-08",
+          "open": 34.689998626708984,
+          "high": 35.0099983215332,
+          "low": 34.34000015258789,
+          "close": 34.59000015258789,
+          "volume": 10993000
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "KDP",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:20.682Z",
+      "updatedAt": "2026-12-09T06:02:10.768Z",
       "fallbackPrice": 30.04
     },
     "KLAC": {
-      "date": "2026-12-07",
-      "open": 141.69000244140625,
-      "high": 142.27999877929688,
-      "low": 137.75999450683594,
-      "close": 140.17999267578125,
-      "volume": 10608500,
-      "prevClose": 145.64999389648438,
+      "date": "2026-12-08",
+      "open": 142.72000122070312,
+      "high": 144.5,
+      "low": 137.8000030517578,
+      "close": 139.7100067138672,
+      "volume": 7813800,
+      "prevClose": 140.17999267578125,
       "history": [
         {
           "date": "2024-12-09",
@@ -379303,23 +379743,31 @@
           "low": 137.75999450683594,
           "close": 140.17999267578125,
           "volume": 10608500
+        },
+        {
+          "date": "2026-12-08",
+          "open": 142.72000122070312,
+          "high": 144.5,
+          "low": 137.8000030517578,
+          "close": 139.7100067138672,
+          "volume": 7813800
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "KLAC",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:20.916Z",
+      "updatedAt": "2026-12-09T06:02:11.017Z",
       "fallbackPrice": 1927.63
     },
     "KHC": {
-      "date": "2026-12-07",
-      "open": 25.989999771118164,
-      "high": 26.299999237060547,
-      "low": 25.645000457763672,
-      "close": 25.68000030517578,
-      "volume": 23427500,
-      "prevClose": 25.540000915527344,
+      "date": "2026-12-08",
+      "open": 25.450000762939453,
+      "high": 25.594999313354492,
+      "low": 25.079999923706055,
+      "close": 25.34000015258789,
+      "volume": 14801900,
+      "prevClose": 25.68000030517578,
       "history": [
         {
           "date": "2024-12-09",
@@ -383320,23 +383768,31 @@
           "low": 25.645000457763672,
           "close": 25.68000030517578,
           "volume": 23427500
+        },
+        {
+          "date": "2026-12-08",
+          "open": 25.450000762939453,
+          "high": 25.594999313354492,
+          "low": 25.079999923706055,
+          "close": 25.34000015258789,
+          "volume": 14801900
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "KHC",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:21.174Z",
+      "updatedAt": "2026-12-09T06:02:11.314Z",
       "fallbackPrice": 24.47
     },
     "LRCX": {
-      "date": "2026-12-07",
-      "open": 190.50999450683594,
-      "high": 191.72999572753906,
-      "low": 183.39999389648438,
-      "close": 190.4199981689453,
-      "volume": 10851100,
-      "prevClose": 196.5,
+      "date": "2026-12-08",
+      "open": 194.2100067138672,
+      "high": 195.2100067138672,
+      "low": 185.5,
+      "close": 188.97000122070312,
+      "volume": 8864800,
+      "prevClose": 190.4199981689453,
       "history": [
         {
           "date": "2024-12-09",
@@ -387337,23 +387793,31 @@
           "low": 183.39999389648438,
           "close": 190.4199981689453,
           "volume": 10851100
+        },
+        {
+          "date": "2026-12-08",
+          "open": 194.2100067138672,
+          "high": 195.2100067138672,
+          "low": 185.5,
+          "close": 188.97000122070312,
+          "volume": 8864800
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "LRCX",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:21.434Z",
+      "updatedAt": "2026-12-09T06:02:11.560Z",
       "fallbackPrice": 318
     },
     "LIN": {
-      "date": "2026-12-07",
-      "open": 531.6199951171875,
-      "high": 531.6199951171875,
-      "low": 520.489990234375,
-      "close": 522.1599731445312,
-      "volume": 1712400,
-      "prevClose": 528.9199829101562,
+      "date": "2026-12-08",
+      "open": 522.8200073242188,
+      "high": 522.9199829101562,
+      "low": 514.8200073242188,
+      "close": 517.4000244140625,
+      "volume": 1495400,
+      "prevClose": 522.1599731445312,
       "history": [
         {
           "date": "2024-12-09",
@@ -391354,23 +391818,31 @@
           "low": 520.489990234375,
           "close": 522.1599731445312,
           "volume": 1712400
+        },
+        {
+          "date": "2026-12-08",
+          "open": 522.8200073242188,
+          "high": 522.9199829101562,
+          "low": 514.8200073242188,
+          "close": 517.4000244140625,
+          "volume": 1495400
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "LIN",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:21.680Z",
+      "updatedAt": "2026-12-09T06:02:11.816Z",
       "fallbackPrice": 501.98
     },
     "LULU": {
-      "date": "2026-12-07",
-      "open": 103.30000305175781,
-      "high": 103.30000305175781,
-      "low": 96.44999694824219,
-      "close": 96.88999938964844,
-      "volume": 4139300,
-      "prevClose": 102.55999755859375,
+      "date": "2026-12-08",
+      "open": 96.43000030517578,
+      "high": 98.54000091552734,
+      "low": 95.11000061035156,
+      "close": 96.12000274658203,
+      "volume": 9191500,
+      "prevClose": 96.88999938964844,
       "history": [
         {
           "date": "2024-12-09",
@@ -395371,23 +395843,31 @@
           "low": 96.44999694824219,
           "close": 96.88999938964844,
           "volume": 4139300
+        },
+        {
+          "date": "2026-12-08",
+          "open": 96.43000030517578,
+          "high": 98.54000091552734,
+          "low": 95.11000061035156,
+          "close": 96.12000274658203,
+          "volume": 9191500
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "LULU",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:21.912Z",
+      "updatedAt": "2026-12-09T06:02:12.013Z",
       "fallbackPrice": 131.33
     },
     "MAR": {
-      "date": "2026-12-07",
-      "open": 424.9700012207031,
-      "high": 427.5899963378906,
-      "low": 423.2099914550781,
-      "close": 425.82000732421875,
-      "volume": 1585800,
-      "prevClose": 423.0299987792969,
+      "date": "2026-12-08",
+      "open": 425.30999755859375,
+      "high": 433.32000732421875,
+      "low": 424.45001220703125,
+      "close": 432.0899963378906,
+      "volume": 1508100,
+      "prevClose": 425.82000732421875,
       "history": [
         {
           "date": "2024-12-09",
@@ -399388,23 +399868,31 @@
           "low": 423.2099914550781,
           "close": 425.82000732421875,
           "volume": 1585800
+        },
+        {
+          "date": "2026-12-08",
+          "open": 425.30999755859375,
+          "high": 433.32000732421875,
+          "low": 424.45001220703125,
+          "close": 432.0899963378906,
+          "volume": 1508100
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "MAR",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:22.268Z",
+      "updatedAt": "2026-12-09T06:02:12.257Z",
       "fallbackPrice": 385.76
     },
     "MRVL": {
-      "date": "2026-12-07",
-      "open": 143.64999389648438,
-      "high": 149,
-      "low": 138.97000122070312,
-      "close": 146.7100067138672,
-      "volume": 24276900,
-      "prevClose": 151.91000366210938,
+      "date": "2026-12-08",
+      "open": 148.7100067138672,
+      "high": 149.02999877929688,
+      "low": 144.25999450683594,
+      "close": 146.7899932861328,
+      "volume": 16726700,
+      "prevClose": 146.7100067138672,
       "history": [
         {
           "date": "2024-12-09",
@@ -403405,23 +403893,31 @@
           "low": 138.97000122070312,
           "close": 146.7100067138672,
           "volume": 24276900
+        },
+        {
+          "date": "2026-12-08",
+          "open": 148.7100067138672,
+          "high": 149.02999877929688,
+          "low": 144.25999450683594,
+          "close": 146.7899932861328,
+          "volume": 16726700
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "MRVL",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:22.498Z",
+      "updatedAt": "2026-12-09T06:02:12.460Z",
       "fallbackPrice": 204.83
     },
     "MELI": {
-      "date": "2026-12-07",
-      "open": 1471.989990234375,
-      "high": 1503.1500244140625,
-      "low": 1464.8299560546875,
-      "close": 1467.0999755859375,
-      "volume": 343700,
-      "prevClose": 1479.5400390625,
+      "date": "2026-12-08",
+      "open": 1417.5,
+      "high": 1482.02001953125,
+      "low": 1414.3699951171875,
+      "close": 1479.1300048828125,
+      "volume": 508500,
+      "prevClose": 1467.0999755859375,
       "history": [
         {
           "date": "2024-12-09",
@@ -407422,23 +407918,31 @@
           "low": 1464.8299560546875,
           "close": 1467.0999755859375,
           "volume": 343700
+        },
+        {
+          "date": "2026-12-08",
+          "open": 1417.5,
+          "high": 1482.02001953125,
+          "low": 1414.3699951171875,
+          "close": 1479.1300048828125,
+          "volume": 508500
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "MELI",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:22.757Z",
+      "updatedAt": "2026-12-09T06:02:12.673Z",
       "fallbackPrice": 1695.53
     },
     "META": {
-      "date": "2026-12-07",
-      "open": 638.0599975585938,
-      "high": 659.1799926757812,
-      "low": 637.3200073242188,
-      "close": 650.5999755859375,
-      "volume": 15804100,
-      "prevClose": 625.7000122070312,
+      "date": "2026-12-08",
+      "open": 659.969970703125,
+      "high": 669.2999877929688,
+      "low": 655.2000122070312,
+      "close": 660.6199951171875,
+      "volume": 16818800,
+      "prevClose": 650.5999755859375,
       "history": [
         {
           "date": "2024-12-09",
@@ -411439,23 +411943,31 @@
           "low": 637.3200073242188,
           "close": 650.5999755859375,
           "volume": 15804100
+        },
+        {
+          "date": "2026-12-08",
+          "open": 659.969970703125,
+          "high": 669.2999877929688,
+          "low": 655.2000122070312,
+          "close": 660.6199951171875,
+          "volume": 16818800
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "META",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:22.998Z",
+      "updatedAt": "2026-12-09T06:02:12.874Z",
       "fallbackPrice": 635.29
     },
     "MCHP": {
-      "date": "2026-12-07",
-      "open": 61.5,
-      "high": 61.619998931884766,
-      "low": 60.36000061035156,
-      "close": 60.560001373291016,
-      "volume": 13806900,
-      "prevClose": 62.5,
+      "date": "2026-12-08",
+      "open": 61.560001373291016,
+      "high": 61.630001068115234,
+      "low": 58.38999938964844,
+      "close": 58.599998474121094,
+      "volume": 13208900,
+      "prevClose": 60.560001373291016,
       "history": [
         {
           "date": "2024-12-09",
@@ -415456,23 +415968,31 @@
           "low": 60.36000061035156,
           "close": 60.560001373291016,
           "volume": 13806900
+        },
+        {
+          "date": "2026-12-08",
+          "open": 61.560001373291016,
+          "high": 61.630001068115234,
+          "low": 58.38999938964844,
+          "close": 58.599998474121094,
+          "volume": 13208900
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "MCHP",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:23.237Z",
+      "updatedAt": "2026-12-09T06:02:13.089Z",
       "fallbackPrice": 96.04
     },
     "MU": {
-      "date": "2026-12-07",
-      "open": 682.1300048828125,
-      "high": 682.1300048828125,
-      "low": 653.8800048828125,
-      "close": 678.1199951171875,
-      "volume": 31010300,
-      "prevClose": 727.0800170898438,
+      "date": "2026-12-08",
+      "open": 682.3099975585938,
+      "high": 688.5599975585938,
+      "low": 658.3499755859375,
+      "close": 665.1500244140625,
+      "volume": 25006500,
+      "prevClose": 678.1199951171875,
       "history": [
         {
           "date": "2024-12-09",
@@ -419473,23 +419993,31 @@
           "low": 653.8800048828125,
           "close": 678.1199951171875,
           "volume": 31010300
+        },
+        {
+          "date": "2026-12-08",
+          "open": 682.3099975585938,
+          "high": 688.5599975585938,
+          "low": 658.3499755859375,
+          "close": 665.1500244140625,
+          "volume": 25006500
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "MU",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:23.519Z",
+      "updatedAt": "2026-12-09T06:02:13.319Z",
       "fallbackPrice": 923.52
     },
     "MSFT": {
-      "date": "2026-12-07",
-      "open": 457.29998779296875,
-      "high": 460.1700134277344,
-      "low": 450.5199890136719,
-      "close": 458.57000732421875,
-      "volume": 22044700,
-      "prevClose": 450,
+      "date": "2026-12-08",
+      "open": 461.8900146484375,
+      "high": 477.8299865722656,
+      "low": 460.69000244140625,
+      "close": 476.8800048828125,
+      "volume": 27281700,
+      "prevClose": 458.57000732421875,
       "history": [
         {
           "date": "2024-12-09",
@@ -423490,23 +424018,31 @@
           "low": 450.5199890136719,
           "close": 458.57000732421875,
           "volume": 22044700
+        },
+        {
+          "date": "2026-12-08",
+          "open": 461.8900146484375,
+          "high": 477.8299865722656,
+          "low": 460.69000244140625,
+          "close": 476.8800048828125,
+          "volume": 27281700
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "MSFT",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:23.784Z",
+      "updatedAt": "2026-12-09T06:02:13.539Z",
       "fallbackPrice": 426.99
     },
     "MSTR": {
-      "date": "2026-12-07",
-      "open": 63.880001068115234,
-      "high": 66.08999633789062,
-      "low": 62.31999969482422,
-      "close": 65.06999969482422,
-      "volume": 44792600,
-      "prevClose": 64.4000015258789,
+      "date": "2026-12-08",
+      "open": 64.95999908447266,
+      "high": 66.05999755859375,
+      "low": 60.95000076293945,
+      "close": 64.4000015258789,
+      "volume": 34444100,
+      "prevClose": 65.06999969482422,
       "history": [
         {
           "date": "2024-12-09",
@@ -427507,23 +428043,31 @@
           "low": 62.31999969482422,
           "close": 65.06999969482422,
           "volume": 44792600
+        },
+        {
+          "date": "2026-12-08",
+          "open": 64.95999908447266,
+          "high": 66.05999755859375,
+          "low": 60.95000076293945,
+          "close": 64.4000015258789,
+          "volume": 34444100
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "MSTR",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:24.008Z",
+      "updatedAt": "2026-12-09T06:02:13.742Z",
       "fallbackPrice": 151.64
     },
     "MDLZ": {
-      "date": "2026-12-07",
-      "open": 67.16000366210938,
-      "high": 67.4000015258789,
-      "low": 66.11000061035156,
-      "close": 66.4000015258789,
-      "volume": 8844700,
-      "prevClose": 66.52999877929688,
+      "date": "2026-12-08",
+      "open": 65.93000030517578,
+      "high": 67.20999908447266,
+      "low": 65.62999725341797,
+      "close": 67.01000213623047,
+      "volume": 8646300,
+      "prevClose": 66.4000015258789,
       "history": [
         {
           "date": "2024-12-09",
@@ -431524,23 +432068,31 @@
           "low": 66.11000061035156,
           "close": 66.4000015258789,
           "volume": 8844700
+        },
+        {
+          "date": "2026-12-08",
+          "open": 65.93000030517578,
+          "high": 67.20999908447266,
+          "low": 65.62999725341797,
+          "close": 67.01000213623047,
+          "volume": 8646300
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "MDLZ",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:24.258Z",
+      "updatedAt": "2026-12-09T06:02:13.963Z",
       "fallbackPrice": 62.39
     },
     "MNST": {
-      "date": "2026-12-07",
-      "open": 45.650001525878906,
-      "high": 45.93000030517578,
-      "low": 45.060001373291016,
-      "close": 45.189998626708984,
-      "volume": 10760700,
-      "prevClose": 45.150001525878906,
+      "date": "2026-12-08",
+      "open": 45.029998779296875,
+      "high": 45.38999938964844,
+      "low": 43.869998931884766,
+      "close": 43.90999984741211,
+      "volume": 8936800,
+      "prevClose": 45.189998626708984,
       "history": [
         {
           "date": "2024-12-09",
@@ -435541,23 +436093,31 @@
           "low": 45.060001373291016,
           "close": 45.189998626708984,
           "volume": 10760700
+        },
+        {
+          "date": "2026-12-08",
+          "open": 45.029998779296875,
+          "high": 45.38999938964844,
+          "low": 43.869998931884766,
+          "close": 43.90999984741211,
+          "volume": 8936800
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "MNST",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:24.525Z",
+      "updatedAt": "2026-12-09T06:02:14.161Z",
       "fallbackPrice": 87.99
     },
     "NFLX": {
-      "date": "2026-12-07",
-      "open": 58.09000015258789,
-      "high": 59.63999938964844,
-      "low": 58.02000045776367,
-      "close": 58.97999954223633,
-      "volume": 36495300,
-      "prevClose": 57.97999954223633,
+      "date": "2026-12-08",
+      "open": 59.18000030517578,
+      "high": 60.68000030517578,
+      "low": 58.790000915527344,
+      "close": 59.459999084472656,
+      "volume": 29266900,
+      "prevClose": 58.97999954223633,
       "history": [
         {
           "date": "2024-12-09",
@@ -439558,23 +440118,31 @@
           "low": 58.02000045776367,
           "close": 58.97999954223633,
           "volume": 36495300
+        },
+        {
+          "date": "2026-12-08",
+          "open": 59.18000030517578,
+          "high": 60.68000030517578,
+          "low": 58.790000915527344,
+          "close": 59.459999084472656,
+          "volume": 29266900
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "NFLX",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:24.744Z",
+      "updatedAt": "2026-12-09T06:02:14.393Z",
       "fallbackPrice": 86.36
     },
     "NVDA": {
-      "date": "2026-12-07",
-      "open": 129.67999267578125,
-      "high": 132.4600067138672,
-      "low": 126.54000091552734,
-      "close": 130.8699951171875,
-      "volume": 330417400,
-      "prevClose": 138.80999755859375,
+      "date": "2026-12-08",
+      "open": 130.77000427246094,
+      "high": 132.92999267578125,
+      "low": 128.75,
+      "close": 129.86000061035156,
+      "volume": 230735700,
+      "prevClose": 130.8699951171875,
       "history": [
         {
           "date": "2024-12-09",
@@ -443575,23 +444143,31 @@
           "low": 126.54000091552734,
           "close": 130.8699951171875,
           "volume": 330417400
+        },
+        {
+          "date": "2026-12-08",
+          "open": 130.77000427246094,
+          "high": 132.92999267578125,
+          "low": 128.75,
+          "close": 129.86000061035156,
+          "volume": 230735700
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "NVDA",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:25.008Z",
+      "updatedAt": "2026-12-09T06:02:14.632Z",
       "fallbackPrice": 214.25
     },
     "NXPI": {
-      "date": "2026-12-07",
-      "open": 266,
-      "high": 268,
-      "low": 257.3800048828125,
-      "close": 258.260009765625,
-      "volume": 4360700,
-      "prevClose": 268.6000061035156,
+      "date": "2026-12-08",
+      "open": 262.0799865722656,
+      "high": 263.3800048828125,
+      "low": 254.38999938964844,
+      "close": 255.0800018310547,
+      "volume": 2585000,
+      "prevClose": 258.260009765625,
       "history": [
         {
           "date": "2024-12-09",
@@ -447592,23 +448168,31 @@
           "low": 257.3800048828125,
           "close": 258.260009765625,
           "volume": 4360700
+        },
+        {
+          "date": "2026-12-08",
+          "open": 262.0799865722656,
+          "high": 263.3800048828125,
+          "low": 254.38999938964844,
+          "close": 255.0800018310547,
+          "volume": 2585000
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "NXPI",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:25.240Z",
+      "updatedAt": "2026-12-09T06:02:14.838Z",
       "fallbackPrice": 330.28
     },
     "ORLY": {
-      "date": "2026-12-07",
-      "open": 91.93000030517578,
-      "high": 92.88999938964844,
-      "low": 91.05999755859375,
-      "close": 92.31999969482422,
-      "volume": 7968600,
-      "prevClose": 91.06999969482422,
+      "date": "2026-12-08",
+      "open": 92.66999816894531,
+      "high": 93.22000122070312,
+      "low": 89.8499984741211,
+      "close": 90.06999969482422,
+      "volume": 5094100,
+      "prevClose": 92.31999969482422,
       "history": [
         {
           "date": "2024-12-09",
@@ -451609,23 +452193,31 @@
           "low": 91.05999755859375,
           "close": 92.31999969482422,
           "volume": 7968600
+        },
+        {
+          "date": "2026-12-08",
+          "open": 92.66999816894531,
+          "high": 93.22000122070312,
+          "low": 89.8499984741211,
+          "close": 90.06999969482422,
+          "volume": 5094100
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ORLY",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:25.497Z",
+      "updatedAt": "2026-12-09T06:02:15.074Z",
       "fallbackPrice": 89.23
     },
     "ODFL": {
-      "date": "2026-12-07",
-      "open": 180.3699951171875,
-      "high": 183.36000061035156,
-      "low": 175.52000427246094,
-      "close": 176.30999755859375,
-      "volume": 1277900,
-      "prevClose": 181.9199981689453,
+      "date": "2026-12-08",
+      "open": 177.02000427246094,
+      "high": 177.57000732421875,
+      "low": 173.0399932861328,
+      "close": 174.49000549316406,
+      "volume": 1173100,
+      "prevClose": 176.30999755859375,
       "history": [
         {
           "date": "2024-12-09",
@@ -455626,23 +456218,31 @@
           "low": 175.52000427246094,
           "close": 176.30999755859375,
           "volume": 1277900
+        },
+        {
+          "date": "2026-12-08",
+          "open": 177.02000427246094,
+          "high": 177.57000732421875,
+          "low": 173.0399932861328,
+          "close": 174.49000549316406,
+          "volume": 1173100
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ODFL",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:25.728Z",
+      "updatedAt": "2026-12-09T06:02:15.296Z",
       "fallbackPrice": 220.86
     },
     "ON": {
-      "date": "2026-12-07",
-      "open": 64.69999694824219,
-      "high": 64.77999877929688,
-      "low": 63.16999816894531,
-      "close": 63.939998626708984,
-      "volume": 11529400,
-      "prevClose": 66.38999938964844,
+      "date": "2026-12-08",
+      "open": 65.37000274658203,
+      "high": 65.5,
+      "low": 61.70000076293945,
+      "close": 62.220001220703125,
+      "volume": 7063200,
+      "prevClose": 63.939998626708984,
       "history": [
         {
           "date": "2024-12-09",
@@ -459643,23 +460243,31 @@
           "low": 63.16999816894531,
           "close": 63.939998626708984,
           "volume": 11529400
+        },
+        {
+          "date": "2026-12-08",
+          "open": 65.37000274658203,
+          "high": 65.5,
+          "low": 61.70000076293945,
+          "close": 62.220001220703125,
+          "volume": 7063200
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ON",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:25.986Z",
+      "updatedAt": "2026-12-09T06:02:15.523Z",
       "fallbackPrice": 123.77
     },
     "PCAR": {
-      "date": "2026-12-07",
-      "open": 113.69000244140625,
-      "high": 114.26000213623047,
-      "low": 111.37000274658203,
-      "close": 111.45999908447266,
-      "volume": 3953000,
-      "prevClose": 113.69000244140625,
+      "date": "2026-12-08",
+      "open": 111.58999633789062,
+      "high": 111.58999633789062,
+      "low": 109.7699966430664,
+      "close": 110.5,
+      "volume": 3501800,
+      "prevClose": 111.45999908447266,
       "history": [
         {
           "date": "2024-12-09",
@@ -463660,23 +464268,31 @@
           "low": 111.37000274658203,
           "close": 111.45999908447266,
           "volume": 3953000
+        },
+        {
+          "date": "2026-12-08",
+          "open": 111.58999633789062,
+          "high": 111.58999633789062,
+          "low": 109.7699966430664,
+          "close": 110.5,
+          "volume": 3501800
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "PCAR",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:26.345Z",
+      "updatedAt": "2026-12-09T06:02:15.743Z",
       "fallbackPrice": 112.22
     },
     "PLTR": {
-      "date": "2026-12-07",
-      "open": 176.2100067138672,
-      "high": 181.08999633789062,
-      "low": 174.27999877929688,
-      "close": 177.55999755859375,
-      "volume": 14255800,
-      "prevClose": 177.9199981689453,
+      "date": "2026-12-08",
+      "open": 179.61500549316406,
+      "high": 187.02000427246094,
+      "low": 178.8000030517578,
+      "close": 184.4199981689453,
+      "volume": 16626000,
+      "prevClose": 177.55999755859375,
       "history": [
         {
           "date": "2024-12-09",
@@ -467677,23 +468293,31 @@
           "low": 174.27999877929688,
           "close": 177.55999755859375,
           "volume": 14255800
+        },
+        {
+          "date": "2026-12-08",
+          "open": 179.61500549316406,
+          "high": 187.02000427246094,
+          "low": 178.8000030517578,
+          "close": 184.4199981689453,
+          "volume": 16626000
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "PLTR",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:26.572Z",
+      "updatedAt": "2026-12-09T06:02:15.940Z",
       "fallbackPrice": 143.34
     },
     "PANW": {
-      "date": "2026-12-07",
-      "open": 474.2799987792969,
-      "high": 476,
-      "low": 445.4599914550781,
-      "close": 455.1400146484375,
-      "volume": 9433500,
-      "prevClose": 466.6099853515625,
+      "date": "2026-12-08",
+      "open": 459.6700134277344,
+      "high": 481.239990234375,
+      "low": 458,
+      "close": 471.1099853515625,
+      "volume": 10120600,
+      "prevClose": 455.1400146484375,
       "history": [
         {
           "date": "2024-12-09",
@@ -471694,23 +472318,31 @@
           "low": 445.4599914550781,
           "close": 455.1400146484375,
           "volume": 9433500
+        },
+        {
+          "date": "2026-12-08",
+          "open": 459.6700134277344,
+          "high": 481.239990234375,
+          "low": 458,
+          "close": 471.1099853515625,
+          "volume": 10120600
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "PANW",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:26.825Z",
+      "updatedAt": "2026-12-09T06:02:16.140Z",
       "fallbackPrice": 257.77
     },
     "PAYX": {
-      "date": "2026-12-07",
-      "open": 118.5199966430664,
-      "high": 119.26000213623047,
-      "low": 115.80000305175781,
-      "close": 115.91999816894531,
-      "volume": 2475600,
-      "prevClose": 116.29000091552734,
+      "date": "2026-12-08",
+      "open": 115.72000122070312,
+      "high": 116.6500015258789,
+      "low": 115.58999633789062,
+      "close": 115.80000305175781,
+      "volume": 1611000,
+      "prevClose": 115.91999816894531,
       "history": [
         {
           "date": "2024-12-09",
@@ -475711,23 +476343,31 @@
           "low": 115.80000305175781,
           "close": 115.91999816894531,
           "volume": 2475600
+        },
+        {
+          "date": "2026-12-08",
+          "open": 115.72000122070312,
+          "high": 116.6500015258789,
+          "low": 115.58999633789062,
+          "close": 115.80000305175781,
+          "volume": 1611000
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "PAYX",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:27.172Z",
+      "updatedAt": "2026-12-09T06:02:16.459Z",
       "fallbackPrice": 95.51
     },
     "PYPL": {
-      "date": "2026-12-07",
-      "open": 57.880001068115234,
-      "high": 58.93000030517578,
-      "low": 57.619998931884766,
-      "close": 57.84000015258789,
-      "volume": 7589200,
-      "prevClose": 57.5099983215332,
+      "date": "2026-12-08",
+      "open": 57.540000915527344,
+      "high": 58.845001220703125,
+      "low": 56.83000183105469,
+      "close": 57.11000061035156,
+      "volume": 11050900,
+      "prevClose": 57.84000015258789,
       "history": [
         {
           "date": "2024-12-09",
@@ -479728,23 +480368,31 @@
           "low": 57.619998931884766,
           "close": 57.84000015258789,
           "volume": 7589200
+        },
+        {
+          "date": "2026-12-08",
+          "open": 57.540000915527344,
+          "high": 58.845001220703125,
+          "low": 56.83000183105469,
+          "close": 57.11000061035156,
+          "volume": 11050900
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "PYPL",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:27.439Z",
+      "updatedAt": "2026-12-09T06:02:16.773Z",
       "fallbackPrice": 44.46
     },
     "PDD": {
-      "date": "2026-12-07",
-      "open": 84.91999816894531,
-      "high": 87.83999633789062,
-      "low": 84.6500015258789,
-      "close": 86.68000030517578,
-      "volume": 8767700,
-      "prevClose": 83.94000244140625,
+      "date": "2026-12-08",
+      "open": 86.44000244140625,
+      "high": 89.97000122070312,
+      "low": 86.30000305175781,
+      "close": 89.1500015258789,
+      "volume": 6645800,
+      "prevClose": 86.68000030517578,
       "history": [
         {
           "date": "2024-12-09",
@@ -483745,23 +484393,31 @@
           "low": 84.6500015258789,
           "close": 86.68000030517578,
           "volume": 8767700
+        },
+        {
+          "date": "2026-12-08",
+          "open": 86.44000244140625,
+          "high": 89.97000122070312,
+          "low": 86.30000305175781,
+          "close": 89.1500015258789,
+          "volume": 6645800
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "PDD",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:27.661Z",
+      "updatedAt": "2026-12-09T06:02:17.066Z",
       "fallbackPrice": 83.03
     },
     "PEP": {
-      "date": "2026-12-07",
-      "open": 139.6699981689453,
-      "high": 139.91000366210938,
-      "low": 137.5,
-      "close": 137.64999389648438,
-      "volume": 9964900,
-      "prevClose": 138.1699981689453,
+      "date": "2026-12-08",
+      "open": 136.63999938964844,
+      "high": 137.6199951171875,
+      "low": 136.22999572753906,
+      "close": 137.10000610351562,
+      "volume": 7939500,
+      "prevClose": 137.64999389648438,
       "history": [
         {
           "date": "2024-12-09",
@@ -487762,23 +488418,31 @@
           "low": 137.5,
           "close": 137.64999389648438,
           "volume": 9964900
+        },
+        {
+          "date": "2026-12-08",
+          "open": 136.63999938964844,
+          "high": 137.6199951171875,
+          "low": 136.22999572753906,
+          "close": 137.10000610351562,
+          "volume": 7939500
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "PEP",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:27.923Z",
+      "updatedAt": "2026-12-09T06:02:17.384Z",
       "fallbackPrice": 146.29
     },
     "QCOM": {
-      "date": "2026-12-07",
-      "open": 159.8699951171875,
-      "high": 160.5399932861328,
-      "low": 154.47999572753906,
-      "close": 155.92999267578125,
-      "volume": 10762300,
-      "prevClose": 161.97000122070312,
+      "date": "2026-12-08",
+      "open": 156.72999572753906,
+      "high": 158.30999755859375,
+      "low": 155.05999755859375,
+      "close": 156.6999969482422,
+      "volume": 6419400,
+      "prevClose": 155.92999267578125,
       "history": [
         {
           "date": "2024-12-09",
@@ -491779,23 +492443,31 @@
           "low": 154.47999572753906,
           "close": 155.92999267578125,
           "volume": 10762300
+        },
+        {
+          "date": "2026-12-08",
+          "open": 156.72999572753906,
+          "high": 158.30999755859375,
+          "low": 155.05999755859375,
+          "close": 156.6999969482422,
+          "volume": 6419400
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "QCOM",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:28.255Z",
+      "updatedAt": "2026-12-09T06:02:17.637Z",
       "fallbackPrice": 243.29
     },
     "REGN": {
-      "date": "2026-12-07",
-      "open": 1018.8599853515625,
-      "high": 1037.9599609375,
-      "low": 1016.8800048828125,
-      "close": 1035.22998046875,
-      "volume": 1170300,
-      "prevClose": 1018.8400268554688,
+      "date": "2026-12-08",
+      "open": 1029.43994140625,
+      "high": 1061.949951171875,
+      "low": 1024.3399658203125,
+      "close": 1060.47998046875,
+      "volume": 1143500,
+      "prevClose": 1035.22998046875,
       "history": [
         {
           "date": "2024-12-09",
@@ -495796,23 +496468,31 @@
           "low": 1016.8800048828125,
           "close": 1035.22998046875,
           "volume": 1170300
+        },
+        {
+          "date": "2026-12-08",
+          "open": 1029.43994140625,
+          "high": 1061.949951171875,
+          "low": 1024.3399658203125,
+          "close": 1060.47998046875,
+          "volume": 1143500
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "REGN",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:28.477Z",
+      "updatedAt": "2026-12-09T06:02:17.837Z",
       "fallbackPrice": 621.52
     },
     "ROP": {
-      "date": "2026-12-07",
-      "open": 499.760009765625,
-      "high": 505,
-      "low": 488.260009765625,
-      "close": 489.6600036621094,
-      "volume": 421700,
-      "prevClose": 492.57000732421875,
+      "date": "2026-12-08",
+      "open": 488.510009765625,
+      "high": 497.760009765625,
+      "low": 486.2300109863281,
+      "close": 486.5299987792969,
+      "volume": 731900,
+      "prevClose": 489.6600036621094,
       "history": [
         {
           "date": "2024-12-09",
@@ -499813,23 +500493,31 @@
           "low": 488.260009765625,
           "close": 489.6600036621094,
           "volume": 421700
+        },
+        {
+          "date": "2026-12-08",
+          "open": 488.510009765625,
+          "high": 497.760009765625,
+          "low": 486.2300109863281,
+          "close": 486.5299987792969,
+          "volume": 731900
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ROP",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:28.750Z",
+      "updatedAt": "2026-12-09T06:02:18.056Z",
       "fallbackPrice": 319.75
     },
     "ROST": {
-      "date": "2026-12-07",
-      "open": 206.0500030517578,
-      "high": 208.3300018310547,
-      "low": 195.97000122070312,
-      "close": 196.77000427246094,
-      "volume": 4234900,
-      "prevClose": 205.02999877929688,
+      "date": "2026-12-08",
+      "open": 196.32000732421875,
+      "high": 197.33999633789062,
+      "low": 192.82000732421875,
+      "close": 194.6699981689453,
+      "volume": 3067300,
+      "prevClose": 196.77000427246094,
       "history": [
         {
           "date": "2024-12-09",
@@ -503830,23 +504518,31 @@
           "low": 195.97000122070312,
           "close": 196.77000427246094,
           "volume": 4234900
+        },
+        {
+          "date": "2026-12-08",
+          "open": 196.32000732421875,
+          "high": 197.33999633789062,
+          "low": 192.82000732421875,
+          "close": 194.6699981689453,
+          "volume": 3067300
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ROST",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:28.990Z",
+      "updatedAt": "2026-12-09T06:02:18.297Z",
       "fallbackPrice": 227.2
     },
     "SHOP": {
-      "date": "2026-12-07",
-      "open": 149,
-      "high": 156.24000549316406,
-      "low": 146.7100067138672,
-      "close": 147.02000427246094,
-      "volume": 14638800,
-      "prevClose": 141.6699981689453,
+      "date": "2026-12-08",
+      "open": 147.67999267578125,
+      "high": 152.57000732421875,
+      "low": 146.20199584960938,
+      "close": 150.85000610351562,
+      "volume": 7066600,
+      "prevClose": 147.02000427246094,
       "history": [
         {
           "date": "2024-12-09",
@@ -507847,23 +508543,31 @@
           "low": 146.7100067138672,
           "close": 147.02000427246094,
           "volume": 14638800
+        },
+        {
+          "date": "2026-12-08",
+          "open": 147.67999267578125,
+          "high": 152.57000732421875,
+          "low": 146.20199584960938,
+          "close": 150.85000610351562,
+          "volume": 7066600
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "SHOP",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:29.216Z",
+      "updatedAt": "2026-12-09T06:02:18.506Z",
       "fallbackPrice": 115.03
     },
     "SBUX": {
-      "date": "2026-12-07",
-      "open": 110.72000122070312,
-      "high": 111.0999984741211,
-      "low": 109.02999877929688,
-      "close": 109.23999786376953,
-      "volume": 7411000,
-      "prevClose": 109.37000274658203,
+      "date": "2026-12-08",
+      "open": 108.88999938964844,
+      "high": 109.30999755859375,
+      "low": 107.6500015258789,
+      "close": 108.55000305175781,
+      "volume": 5060900,
+      "prevClose": 109.23999786376953,
       "history": [
         {
           "date": "2024-12-09",
@@ -511864,23 +512568,31 @@
           "low": 109.02999877929688,
           "close": 109.23999786376953,
           "volume": 7411000
+        },
+        {
+          "date": "2026-12-08",
+          "open": 108.88999938964844,
+          "high": 109.30999755859375,
+          "low": 107.6500015258789,
+          "close": 108.55000305175781,
+          "volume": 5060900
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "SBUX",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:29.448Z",
+      "updatedAt": "2026-12-09T06:02:18.743Z",
       "fallbackPrice": 100.75
     },
     "SNPS": {
-      "date": "2026-12-07",
-      "open": 405.8399963378906,
-      "high": 405.8399963378906,
-      "low": 391.8599853515625,
-      "close": 399.8999938964844,
-      "volume": 2333200,
-      "prevClose": 406.45001220703125,
+      "date": "2026-12-08",
+      "open": 399.9700012207031,
+      "high": 420.8800048828125,
+      "low": 399,
+      "close": 419.80999755859375,
+      "volume": 2534000,
+      "prevClose": 399.8999938964844,
       "history": [
         {
           "date": "2024-12-09",
@@ -515881,23 +516593,31 @@
           "low": 391.8599853515625,
           "close": 399.8999938964844,
           "volume": 2333200
+        },
+        {
+          "date": "2026-12-08",
+          "open": 399.9700012207031,
+          "high": 420.8800048828125,
+          "low": 399,
+          "close": 419.80999755859375,
+          "volume": 2534000
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "SNPS",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:29.671Z",
+      "updatedAt": "2026-12-09T06:02:18.943Z",
       "fallbackPrice": 480.64
     },
     "TMUS": {
-      "date": "2026-12-07",
-      "open": 170.85000610351562,
-      "high": 172.97999572753906,
-      "low": 168.50999450683594,
-      "close": 168.8699951171875,
-      "volume": 4555600,
-      "prevClose": 168.1699981689453,
+      "date": "2026-12-08",
+      "open": 167.52000427246094,
+      "high": 169.1199951171875,
+      "low": 163.35000610351562,
+      "close": 165.33999633789062,
+      "volume": 4855600,
+      "prevClose": 168.8699951171875,
       "history": [
         {
           "date": "2024-12-09",
@@ -519898,23 +520618,31 @@
           "low": 168.50999450683594,
           "close": 168.8699951171875,
           "volume": 4555600
+        },
+        {
+          "date": "2026-12-08",
+          "open": 167.52000427246094,
+          "high": 169.1199951171875,
+          "low": 163.35000610351562,
+          "close": 165.33999633789062,
+          "volume": 4855600
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "TMUS",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:29.938Z",
+      "updatedAt": "2026-12-09T06:02:19.156Z",
       "fallbackPrice": 189.01
     },
     "TTWO": {
-      "date": "2026-12-07",
-      "open": 232.94000244140625,
-      "high": 237.7100067138672,
-      "low": 229.4499969482422,
-      "close": 232.02999877929688,
-      "volume": 2080600,
-      "prevClose": 232.3800048828125,
+      "date": "2026-12-08",
+      "open": 232.05999755859375,
+      "high": 239.02999877929688,
+      "low": 231.38999938964844,
+      "close": 237.24000549316406,
+      "volume": 2403800,
+      "prevClose": 232.02999877929688,
       "history": [
         {
           "date": "2024-12-09",
@@ -523915,23 +524643,31 @@
           "low": 229.4499969482422,
           "close": 232.02999877929688,
           "volume": 2080600
+        },
+        {
+          "date": "2026-12-08",
+          "open": 232.05999755859375,
+          "high": 239.02999877929688,
+          "low": 231.38999938964844,
+          "close": 237.24000549316406,
+          "volume": 2403800
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "TTWO",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:30.160Z",
+      "updatedAt": "2026-12-09T06:02:19.360Z",
       "fallbackPrice": 217.87
     },
     "TSLA": {
-      "date": "2026-12-07",
-      "open": 370.80999755859375,
-      "high": 371.6000061035156,
-      "low": 357.70001220703125,
-      "close": 368.1199951171875,
-      "volume": 73601300,
-      "prevClose": 410.6499938964844,
+      "date": "2026-12-08",
+      "open": 360.0299987792969,
+      "high": 366.5400085449219,
+      "low": 351.92999267578125,
+      "close": 364.70001220703125,
+      "volume": 41035300,
+      "prevClose": 368.1199951171875,
       "history": [
         {
           "date": "2024-12-09",
@@ -527932,23 +528668,31 @@
           "low": 357.70001220703125,
           "close": 368.1199951171875,
           "volume": 73601300
+        },
+        {
+          "date": "2026-12-08",
+          "open": 360.0299987792969,
+          "high": 366.5400085449219,
+          "low": 351.92999267578125,
+          "close": 364.70001220703125,
+          "volume": 41035300
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "TSLA",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:30.409Z",
+      "updatedAt": "2026-12-09T06:02:19.562Z",
       "fallbackPrice": 442.1
     },
     "TXN": {
-      "date": "2026-12-07",
-      "open": 276.010009765625,
-      "high": 277.57000732421875,
-      "low": 272.2300109863281,
-      "close": 274.30999755859375,
-      "volume": 6687400,
-      "prevClose": 282.19000244140625,
+      "date": "2026-12-08",
+      "open": 277.6700134277344,
+      "high": 279.7099914550781,
+      "low": 274.8999938964844,
+      "close": 276.1700134277344,
+      "volume": 5420100,
+      "prevClose": 274.30999755859375,
       "history": [
         {
           "date": "2024-12-09",
@@ -531949,23 +532693,31 @@
           "low": 272.2300109863281,
           "close": 274.30999755859375,
           "volume": 6687400
+        },
+        {
+          "date": "2026-12-08",
+          "open": 277.6700134277344,
+          "high": 279.7099914550781,
+          "low": 274.8999938964844,
+          "close": 276.1700134277344,
+          "volume": 5420100
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "TXN",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:30.680Z",
+      "updatedAt": "2026-12-09T06:02:19.808Z",
       "fallbackPrice": 315.95
     },
     "TRI": {
-      "date": "2026-12-07",
-      "open": 111.33000183105469,
-      "high": 113.93000030517578,
-      "low": 109.54000091552734,
-      "close": 109.87999725341797,
-      "volume": 927900,
-      "prevClose": 110.2699966430664,
+      "date": "2026-12-08",
+      "open": 110.05999755859375,
+      "high": 112.9000015258789,
+      "low": 109.77999877929688,
+      "close": 111.83999633789062,
+      "volume": 577300,
+      "prevClose": 109.87999725341797,
       "history": [
         {
           "date": "2024-12-09",
@@ -535966,23 +536718,31 @@
           "low": 109.54000091552734,
           "close": 109.87999725341797,
           "volume": 927900
+        },
+        {
+          "date": "2026-12-08",
+          "open": 110.05999755859375,
+          "high": 112.9000015258789,
+          "low": 109.77999877929688,
+          "close": 111.83999633789062,
+          "volume": 577300
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "TRI",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:30.952Z",
+      "updatedAt": "2026-12-09T06:02:20.036Z",
       "fallbackPrice": 84.49
     },
     "TTD": {
-      "date": "2026-12-07",
-      "open": 15.074999809265137,
-      "high": 15.59000015258789,
-      "low": 14.125,
-      "close": 14.1899995803833,
-      "volume": 21720800,
-      "prevClose": 14.970000267028809,
+      "date": "2026-12-08",
+      "open": 14.15999984741211,
+      "high": 15.359999656677246,
+      "low": 14.15999984741211,
+      "close": 15.350000381469727,
+      "volume": 17377700,
+      "prevClose": 14.1899995803833,
       "history": [
         {
           "date": "2024-12-09",
@@ -539983,23 +540743,31 @@
           "low": 14.125,
           "close": 14.1899995803833,
           "volume": 21720800
+        },
+        {
+          "date": "2026-12-08",
+          "open": 14.15999984741211,
+          "high": 15.359999656677246,
+          "low": 14.15999984741211,
+          "close": 15.350000381469727,
+          "volume": 17377700
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "TTD",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:31.171Z",
+      "updatedAt": "2026-12-09T06:02:20.237Z",
       "fallbackPrice": 21.15
     },
     "VRSK": {
-      "date": "2026-12-07",
-      "open": 206.27000427246094,
-      "high": 207.5399932861328,
-      "low": 201.6699981689453,
-      "close": 202.47999572753906,
-      "volume": 1750800,
-      "prevClose": 202.52000427246094,
+      "date": "2026-12-08",
+      "open": 202.6199951171875,
+      "high": 211.88999938964844,
+      "low": 199.7100067138672,
+      "close": 210.89999389648438,
+      "volume": 5331800,
+      "prevClose": 202.47999572753906,
       "history": [
         {
           "date": "2024-12-09",
@@ -544000,23 +544768,31 @@
           "low": 201.6699981689453,
           "close": 202.47999572753906,
           "volume": 1750800
+        },
+        {
+          "date": "2026-12-08",
+          "open": 202.6199951171875,
+          "high": 211.88999938964844,
+          "low": 199.7100067138672,
+          "close": 210.89999389648438,
+          "volume": 5331800
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "VRSK",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:31.396Z",
+      "updatedAt": "2026-12-09T06:02:20.469Z",
       "fallbackPrice": 172.82
     },
     "VRTX": {
-      "date": "2026-12-07",
-      "open": 539,
-      "high": 547.719970703125,
-      "low": 539,
-      "close": 546.0499877929688,
-      "volume": 936000,
-      "prevClose": 547.3400268554688,
+      "date": "2026-12-08",
+      "open": 544.6599731445312,
+      "high": 544.6599731445312,
+      "low": 533,
+      "close": 540,
+      "volume": 694500,
+      "prevClose": 546.0499877929688,
       "history": [
         {
           "date": "2024-12-09",
@@ -548017,13 +548793,21 @@
           "low": 539,
           "close": 546.0499877929688,
           "volume": 936000
+        },
+        {
+          "date": "2026-12-08",
+          "open": 544.6599731445312,
+          "high": 544.6599731445312,
+          "low": 533,
+          "close": 540,
+          "volume": 694500
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "VRTX",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:31.624Z",
+      "updatedAt": "2026-12-09T06:02:20.750Z",
       "fallbackPrice": 447.97
     },
     "WBD": {
@@ -548048,17 +548832,17 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "WBD",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:31.844Z",
+      "updatedAt": "2026-12-09T06:02:20.945Z",
       "fallbackPrice": 27.04
     },
     "WDAY": {
-      "date": "2026-12-07",
-      "open": 176.9600067138672,
-      "high": 177.72999572753906,
-      "low": 170.8000030517578,
-      "close": 171.19000244140625,
-      "volume": 2615700,
-      "prevClose": 173.52000427246094,
+      "date": "2026-12-08",
+      "open": 170.33999633789062,
+      "high": 177,
+      "low": 169.6300048828125,
+      "close": 176.39999389648438,
+      "volume": 1834200,
+      "prevClose": 171.19000244140625,
       "history": [
         {
           "date": "2024-12-09",
@@ -552059,23 +552843,31 @@
           "low": 170.8000030517578,
           "close": 171.19000244140625,
           "volume": 2615700
+        },
+        {
+          "date": "2026-12-08",
+          "open": 170.33999633789062,
+          "high": 177,
+          "low": 169.6300048828125,
+          "close": 176.39999389648438,
+          "volume": 1834200
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "WDAY",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:32.072Z",
+      "updatedAt": "2026-12-09T06:02:21.169Z",
       "fallbackPrice": 130.01
     },
     "XEL": {
-      "date": "2026-12-07",
-      "open": 81.76000213623047,
-      "high": 81.87000274658203,
-      "low": 80.51000213623047,
-      "close": 80.91000366210938,
-      "volume": 10492400,
-      "prevClose": 81.76000213623047,
+      "date": "2026-12-08",
+      "open": 80.66999816894531,
+      "high": 80.8499984741211,
+      "low": 79.56999969482422,
+      "close": 79.77999877929688,
+      "volume": 9649900,
+      "prevClose": 80.91000366210938,
       "history": [
         {
           "date": "2024-12-09",
@@ -556076,23 +556868,31 @@
           "low": 80.51000213623047,
           "close": 80.91000366210938,
           "volume": 10492400
+        },
+        {
+          "date": "2026-12-08",
+          "open": 80.66999816894531,
+          "high": 80.8499984741211,
+          "low": 79.56999969482422,
+          "close": 79.77999877929688,
+          "volume": 9649900
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "XEL",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:32.329Z",
+      "updatedAt": "2026-12-09T06:02:21.419Z",
       "fallbackPrice": 79.26
     },
     "ZS": {
-      "date": "2026-12-07",
-      "open": 298.260009765625,
-      "high": 299,
-      "low": 271.7449951171875,
-      "close": 273.8500061035156,
-      "volume": 2660800,
-      "prevClose": 296.94000244140625,
+      "date": "2026-12-08",
+      "open": 275,
+      "high": 294,
+      "low": 274.6000061035156,
+      "close": 287.3599853515625,
+      "volume": 2539500,
+      "prevClose": 273.8500061035156,
       "history": [
         {
           "date": "2024-12-09",
@@ -560093,13 +560893,21 @@
           "low": 271.7449951171875,
           "close": 273.8500061035156,
           "volume": 2660800
+        },
+        {
+          "date": "2026-12-08",
+          "open": 275,
+          "high": 294,
+          "low": 274.6000061035156,
+          "close": 287.3599853515625,
+          "volume": 2539500
         }
       ],
-      "historyCount": 500,
+      "historyCount": 501,
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ZS",
       "error": "",
-      "updatedAt": "2026-12-09T01:20:32.583Z",
+      "updatedAt": "2026-12-09T06:02:21.620Z",
       "fallbackPrice": 130.04
     }
   }

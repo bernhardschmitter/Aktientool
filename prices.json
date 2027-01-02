@@ -1,6 +1,6 @@
 {
   "version": "V4.0.8-history",
-  "generatedAt": "2027-01-01T21:44:02.804Z",
+  "generatedAt": "2027-01-02T02:09:36.711Z",
   "source": "Automatisches EOD-Update via GitHub Action / Yahoo Finance mit Stooq-Fallback",
   "symbolsTotal": 144,
   "count": 143,
@@ -4085,7 +4085,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ADS.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:33.426Z",
+      "updatedAt": "2027-01-02T02:09:03.836Z",
       "fallbackPrice": 167.15
     },
     "AIR.DE": {
@@ -8166,7 +8166,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "AIR.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:33.636Z",
+      "updatedAt": "2027-01-02T02:09:04.095Z",
       "fallbackPrice": 177.76
     },
     "ALV.DE": {
@@ -12247,7 +12247,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ALV.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:33.844Z",
+      "updatedAt": "2027-01-02T02:09:04.322Z",
       "fallbackPrice": 380.9
     },
     "BAS.DE": {
@@ -16328,7 +16328,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "BAS.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:34.095Z",
+      "updatedAt": "2027-01-02T02:09:04.551Z",
       "fallbackPrice": 50.72
     },
     "BAYN.DE": {
@@ -20409,7 +20409,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "BAYN.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:34.335Z",
+      "updatedAt": "2027-01-02T02:09:04.810Z",
       "fallbackPrice": 37.84
     },
     "BEI.DE": {
@@ -24490,7 +24490,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "BEI.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:34.589Z",
+      "updatedAt": "2027-01-02T02:09:05.042Z",
       "fallbackPrice": 71.72
     },
     "BMW.DE": {
@@ -28571,7 +28571,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "BMW.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:34.808Z",
+      "updatedAt": "2027-01-02T02:09:05.268Z",
       "fallbackPrice": 75.94
     },
     "BNR": {
@@ -32596,7 +32596,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "BNR",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:34.990Z",
+      "updatedAt": "2027-01-02T02:09:05.469Z",
       "fallbackPrice": 10.1
     },
     "CBK.DE": {
@@ -36677,7 +36677,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CBK.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:35.199Z",
+      "updatedAt": "2027-01-02T02:09:05.699Z",
       "fallbackPrice": 36.79
     },
     "CON": {
@@ -40702,7 +40702,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CON",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:35.389Z",
+      "updatedAt": "2027-01-02T02:09:05.904Z",
       "fallbackPrice": 25.36
     },
     "1COV.DE": {
@@ -40727,7 +40727,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "1COV.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:35.566Z",
+      "updatedAt": "2027-01-02T02:09:06.152Z",
       "fallbackPrice": null
     },
     "DTG": {
@@ -44752,7 +44752,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "DTG",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:35.759Z",
+      "updatedAt": "2027-01-02T02:09:06.439Z",
       "fallbackPrice": 16.84
     },
     "DBK.DE": {
@@ -48833,7 +48833,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "DBK.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:35.962Z",
+      "updatedAt": "2027-01-02T02:09:06.684Z",
       "fallbackPrice": 28.4
     },
     "DB1.DE": {
@@ -52914,7 +52914,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "DB1.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:36.173Z",
+      "updatedAt": "2027-01-02T02:09:06.965Z",
       "fallbackPrice": 248.2
     },
     "DHL.DE": {
@@ -56995,7 +56995,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "DHL.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:36.416Z",
+      "updatedAt": "2027-01-02T02:09:07.219Z",
       "fallbackPrice": 51.28
     },
     "DTE.DE": {
@@ -61076,7 +61076,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "DTE.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:36.621Z",
+      "updatedAt": "2027-01-02T02:09:07.441Z",
       "fallbackPrice": 28.95
     },
     "EOAN.DE": {
@@ -65157,7 +65157,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "EOAN.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:36.876Z",
+      "updatedAt": "2027-01-02T02:09:07.726Z",
       "fallbackPrice": 17.99
     },
     "FME.DE": {
@@ -69238,7 +69238,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "FME.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:37.093Z",
+      "updatedAt": "2027-01-02T02:09:07.979Z",
       "fallbackPrice": 37.24
     },
     "FRE.DE": {
@@ -73319,7 +73319,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "FRE.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:37.309Z",
+      "updatedAt": "2027-01-02T02:09:08.214Z",
       "fallbackPrice": 36.71
     },
     "HNR1.DE": {
@@ -77400,7 +77400,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "HNR1.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:37.515Z",
+      "updatedAt": "2027-01-02T02:09:08.469Z",
       "fallbackPrice": 234.8
     },
     "HFG.DE": {
@@ -81481,7 +81481,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "HFG.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:37.712Z",
+      "updatedAt": "2027-01-02T02:09:08.696Z",
       "fallbackPrice": 4.401
     },
     "HEN3.DE": {
@@ -85562,7 +85562,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "HEN3.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:37.910Z",
+      "updatedAt": "2027-01-02T02:09:08.921Z",
       "fallbackPrice": 67.2
     },
     "IFX.DE": {
@@ -89643,7 +89643,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "IFX.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:38.131Z",
+      "updatedAt": "2027-01-02T02:09:09.144Z",
       "fallbackPrice": 80.11
     },
     "MBG.DE": {
@@ -93724,7 +93724,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "MBG.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:38.391Z",
+      "updatedAt": "2027-01-02T02:09:09.406Z",
       "fallbackPrice": 52.71
     },
     "MRK.DE": {
@@ -97805,7 +97805,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "MRK.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:38.595Z",
+      "updatedAt": "2027-01-02T02:09:09.629Z",
       "fallbackPrice": 129.95
     },
     "MTX.DE": {
@@ -101886,7 +101886,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "MTX.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:38.796Z",
+      "updatedAt": "2027-01-02T02:09:09.873Z",
       "fallbackPrice": 315.4
     },
     "MUV2.DE": {
@@ -105967,7 +105967,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "MUV2.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:39.009Z",
+      "updatedAt": "2027-01-02T02:09:10.122Z",
       "fallbackPrice": 456.8
     },
     "P911.DE": {
@@ -110048,7 +110048,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "P911.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:39.207Z",
+      "updatedAt": "2027-01-02T02:09:10.326Z",
       "fallbackPrice": 47.65
     },
     "PAH3.DE": {
@@ -114129,7 +114129,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "PAH3.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:39.406Z",
+      "updatedAt": "2027-01-02T02:09:10.564Z",
       "fallbackPrice": 32.67
     },
     "PUM.DE": {
@@ -118210,7 +118210,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "PUM.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:39.602Z",
+      "updatedAt": "2027-01-02T02:09:10.815Z",
       "fallbackPrice": 30
     },
     "QIA.DE": {
@@ -122291,7 +122291,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "QIA.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:39.840Z",
+      "updatedAt": "2027-01-02T02:09:11.029Z",
       "fallbackPrice": 31.51
     },
     "RHM.DE": {
@@ -126372,7 +126372,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "RHM.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:40.057Z",
+      "updatedAt": "2027-01-02T02:09:11.279Z",
       "fallbackPrice": 1284
     },
     "RWE.DE": {
@@ -130453,7 +130453,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "RWE.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:40.258Z",
+      "updatedAt": "2027-01-02T02:09:11.507Z",
       "fallbackPrice": 54.48
     },
     "SAP.DE": {
@@ -134534,7 +134534,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "SAP.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:40.464Z",
+      "updatedAt": "2027-01-02T02:09:11.743Z",
       "fallbackPrice": 151.6
     },
     "SRT3.DE": {
@@ -138615,7 +138615,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "SRT3.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:40.666Z",
+      "updatedAt": "2027-01-02T02:09:11.992Z",
       "fallbackPrice": 240
     },
     "SIE.DE": {
@@ -142696,7 +142696,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "SIE.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:40.865Z",
+      "updatedAt": "2027-01-02T02:09:12.218Z",
       "fallbackPrice": 271.65
     },
     "ENR.DE": {
@@ -146777,7 +146777,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ENR.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:41.059Z",
+      "updatedAt": "2027-01-02T02:09:12.449Z",
       "fallbackPrice": 166.76
     },
     "SHL.DE": {
@@ -150858,7 +150858,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "SHL.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:41.261Z",
+      "updatedAt": "2027-01-02T02:09:12.661Z",
       "fallbackPrice": 34.88
     },
     "SY1.DE": {
@@ -154939,7 +154939,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "SY1.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:41.452Z",
+      "updatedAt": "2027-01-02T02:09:12.880Z",
       "fallbackPrice": 81.08
     },
     "VOW3.DE": {
@@ -159020,7 +159020,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "VOW3.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:41.689Z",
+      "updatedAt": "2027-01-02T02:09:13.114Z",
       "fallbackPrice": 92.56
     },
     "VNA.DE": {
@@ -163101,11 +163101,11 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "VNA.DE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:41.903Z",
+      "updatedAt": "2027-01-02T02:09:13.335Z",
       "fallbackPrice": 21.66
     },
     "TESG.SG": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "open": 63.79,
       "high": 63.79,
       "low": 63.79,
@@ -163122,7 +163122,7 @@
           "volume": 0
         },
         {
-          "date": "2027-01-01",
+          "date": "2027-01-02",
           "open": 63.79,
           "high": 63.79,
           "low": 63.79,
@@ -163134,7 +163134,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "TESG.SG",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:42.090Z",
+      "updatedAt": "2027-01-02T02:09:13.537Z",
       "fallbackPrice": 65.865
     },
     "ADBE": {
@@ -167159,7 +167159,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ADBE",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:42.318Z",
+      "updatedAt": "2027-01-02T02:09:13.826Z",
       "fallbackPrice": 241.44
     },
     "AMD": {
@@ -171184,7 +171184,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "AMD",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:42.565Z",
+      "updatedAt": "2027-01-02T02:09:14.054Z",
       "fallbackPrice": 518.09
     },
     "ABNB": {
@@ -175209,7 +175209,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ABNB",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:42.796Z",
+      "updatedAt": "2027-01-02T02:09:14.282Z",
       "fallbackPrice": 134.5
     },
     "GOOGL": {
@@ -179234,7 +179234,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "GOOGL",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:43.001Z",
+      "updatedAt": "2027-01-02T02:09:14.512Z",
       "fallbackPrice": 390.13
     },
     "GOOG": {
@@ -183259,7 +183259,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "GOOG",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:43.194Z",
+      "updatedAt": "2027-01-02T02:09:14.742Z",
       "fallbackPrice": 386.12
     },
     "AMZN": {
@@ -187284,7 +187284,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "AMZN",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:43.444Z",
+      "updatedAt": "2027-01-02T02:09:14.945Z",
       "fallbackPrice": 274
     },
     "AEP": {
@@ -191309,7 +191309,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "AEP",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:43.711Z",
+      "updatedAt": "2027-01-02T02:09:15.211Z",
       "fallbackPrice": 127.76
     },
     "AMGN": {
@@ -195334,7 +195334,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "AMGN",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:43.901Z",
+      "updatedAt": "2027-01-02T02:09:15.424Z",
       "fallbackPrice": 336.48
     },
     "ADI": {
@@ -199359,7 +199359,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ADI",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:44.114Z",
+      "updatedAt": "2027-01-02T02:09:15.673Z",
       "fallbackPrice": 419.01
     },
     "AAPL": {
@@ -203384,7 +203384,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "AAPL",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:44.329Z",
+      "updatedAt": "2027-01-02T02:09:15.913Z",
       "fallbackPrice": 312.51
     },
     "AMAT": {
@@ -207409,7 +207409,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "AMAT",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:44.564Z",
+      "updatedAt": "2027-01-02T02:09:16.135Z",
       "fallbackPrice": 449.68
     },
     "APP": {
@@ -211434,7 +211434,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "APP",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:44.740Z",
+      "updatedAt": "2027-01-02T02:09:16.338Z",
       "fallbackPrice": 599.89
     },
     "ARM": {
@@ -215459,7 +215459,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ARM",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:44.922Z",
+      "updatedAt": "2027-01-02T02:09:16.543Z",
       "fallbackPrice": 335.27
     },
     "ASML": {
@@ -219484,7 +219484,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ASML",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:45.112Z",
+      "updatedAt": "2027-01-02T02:09:16.793Z",
       "fallbackPrice": 1605.77
     },
     "AZN": {
@@ -223509,7 +223509,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "AZN",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:45.326Z",
+      "updatedAt": "2027-01-02T02:09:17.040Z",
       "fallbackPrice": 185.33
     },
     "TEAM": {
@@ -227534,7 +227534,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "TEAM",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:45.506Z",
+      "updatedAt": "2027-01-02T02:09:17.245Z",
       "fallbackPrice": 93.29
     },
     "ADSK": {
@@ -231559,7 +231559,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ADSK",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:45.703Z",
+      "updatedAt": "2027-01-02T02:09:17.461Z",
       "fallbackPrice": 240.95
     },
     "ADP": {
@@ -235584,7 +235584,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ADP",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:45.907Z",
+      "updatedAt": "2027-01-02T02:09:17.721Z",
       "fallbackPrice": 219.86
     },
     "AXON": {
@@ -239609,7 +239609,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "AXON",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:46.086Z",
+      "updatedAt": "2027-01-02T02:09:17.948Z",
       "fallbackPrice": 439.32
     },
     "BKR": {
@@ -243634,7 +243634,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "BKR",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:46.295Z",
+      "updatedAt": "2027-01-02T02:09:18.179Z",
       "fallbackPrice": 64.71
     },
     "BIB": {
@@ -247659,7 +247659,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "BIB",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:46.492Z",
+      "updatedAt": "2027-01-02T02:09:18.395Z",
       "fallbackPrice": 84.84
     },
     "BKNG": {
@@ -251684,7 +251684,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "BKNG",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:46.718Z",
+      "updatedAt": "2027-01-02T02:09:18.636Z",
       "fallbackPrice": 169.82
     },
     "AVGO": {
@@ -255709,7 +255709,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "AVGO",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:46.915Z",
+      "updatedAt": "2027-01-02T02:09:18.860Z",
       "fallbackPrice": 426.58
     },
     "CDNS": {
@@ -259734,7 +259734,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CDNS",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:47.118Z",
+      "updatedAt": "2027-01-02T02:09:19.062Z",
       "fallbackPrice": 373.85
     },
     "CDW": {
@@ -263759,7 +263759,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CDW",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:47.307Z",
+      "updatedAt": "2027-01-02T02:09:19.297Z",
       "fallbackPrice": 116.16
     },
     "CHTR": {
@@ -267784,7 +267784,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CHTR",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:47.488Z",
+      "updatedAt": "2027-01-02T02:09:19.502Z",
       "fallbackPrice": 147.26
     },
     "CTAS": {
@@ -271809,7 +271809,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CTAS",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:47.707Z",
+      "updatedAt": "2027-01-02T02:09:19.754Z",
       "fallbackPrice": 173.06
     },
     "CSCO": {
@@ -275834,7 +275834,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CSCO",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:47.946Z",
+      "updatedAt": "2027-01-02T02:09:19.972Z",
       "fallbackPrice": 118.64
     },
     "CCEP": {
@@ -279859,7 +279859,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CCEP",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:48.151Z",
+      "updatedAt": "2027-01-02T02:09:20.206Z",
       "fallbackPrice": 92.29
     },
     "CTSH": {
@@ -283884,7 +283884,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CTSH",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:48.345Z",
+      "updatedAt": "2027-01-02T02:09:20.440Z",
       "fallbackPrice": 53.85
     },
     "CMCSA": {
@@ -287909,7 +287909,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CMCSA",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:48.546Z",
+      "updatedAt": "2027-01-02T02:09:20.673Z",
       "fallbackPrice": 25.16
     },
     "CEG": {
@@ -291934,7 +291934,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CEG",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:48.740Z",
+      "updatedAt": "2027-01-02T02:09:20.880Z",
       "fallbackPrice": 286.31
     },
     "CPRT": {
@@ -295959,7 +295959,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CPRT",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:48.914Z",
+      "updatedAt": "2027-01-02T02:09:21.106Z",
       "fallbackPrice": 33.28
     },
     "CSGP": {
@@ -299984,7 +299984,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CSGP",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:49.091Z",
+      "updatedAt": "2027-01-02T02:09:21.334Z",
       "fallbackPrice": 32.3
     },
     "COST": {
@@ -304009,7 +304009,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "COST",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:49.297Z",
+      "updatedAt": "2027-01-02T02:09:21.554Z",
       "fallbackPrice": 995.2
     },
     "CRWD": {
@@ -308034,7 +308034,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CRWD",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:49.475Z",
+      "updatedAt": "2027-01-02T02:09:21.755Z",
       "fallbackPrice": 671
     },
     "CSX": {
@@ -312059,7 +312059,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "CSX",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:49.677Z",
+      "updatedAt": "2027-01-02T02:09:22.005Z",
       "fallbackPrice": 45.81
     },
     "DDOG": {
@@ -316084,7 +316084,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "DDOG",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:49.863Z",
+      "updatedAt": "2027-01-02T02:09:22.234Z",
       "fallbackPrice": 225.24
     },
     "DXCM": {
@@ -320109,7 +320109,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "DXCM",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:50.041Z",
+      "updatedAt": "2027-01-02T02:09:22.460Z",
       "fallbackPrice": 72.34
     },
     "FANG": {
@@ -324134,7 +324134,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "FANG",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:50.222Z",
+      "updatedAt": "2027-01-02T02:09:22.677Z",
       "fallbackPrice": 194.14
     },
     "DASH": {
@@ -328159,7 +328159,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "DASH",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:50.401Z",
+      "updatedAt": "2027-01-02T02:09:22.884Z",
       "fallbackPrice": 156.7
     },
     "EA": {
@@ -328184,7 +328184,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "EA",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:50.578Z",
+      "updatedAt": "2027-01-02T02:09:23.085Z",
       "fallbackPrice": 201.15
     },
     "EXC": {
@@ -332209,7 +332209,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "EXC",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:50.807Z",
+      "updatedAt": "2027-01-02T02:09:23.348Z",
       "fallbackPrice": 45.58
     },
     "FAST": {
@@ -336234,7 +336234,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "FAST",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:51.008Z",
+      "updatedAt": "2027-01-02T02:09:23.571Z",
       "fallbackPrice": 44.76
     },
     "FTNT": {
@@ -340259,7 +340259,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "FTNT",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:51.180Z",
+      "updatedAt": "2027-01-02T02:09:23.796Z",
       "fallbackPrice": 129.7
     },
     "GEHC": {
@@ -344284,7 +344284,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "GEHC",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:51.401Z",
+      "updatedAt": "2027-01-02T02:09:24.002Z",
       "fallbackPrice": 62.86
     },
     "GILD": {
@@ -348309,7 +348309,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "GILD",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:51.607Z",
+      "updatedAt": "2027-01-02T02:09:24.271Z",
       "fallbackPrice": 136.22
     },
     "GFS": {
@@ -352334,7 +352334,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "GFS",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:51.794Z",
+      "updatedAt": "2027-01-02T02:09:24.499Z",
       "fallbackPrice": 80.63
     },
     "HON": {
@@ -356359,7 +356359,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "HON",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:52.038Z",
+      "updatedAt": "2027-01-02T02:09:24.777Z",
       "fallbackPrice": 233
     },
     "IDXX": {
@@ -360384,7 +360384,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "IDXX",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:52.230Z",
+      "updatedAt": "2027-01-02T02:09:24.979Z",
       "fallbackPrice": 568.03
     },
     "INTC": {
@@ -364409,7 +364409,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "INTC",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:52.999Z",
+      "updatedAt": "2027-01-02T02:09:25.810Z",
       "fallbackPrice": 120.89
     },
     "INTU": {
@@ -368434,7 +368434,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "INTU",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:52.676Z",
+      "updatedAt": "2027-01-02T02:09:25.435Z",
       "fallbackPrice": 313
     },
     "ISRG": {
@@ -372459,7 +372459,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ISRG",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:52.870Z",
+      "updatedAt": "2027-01-02T02:09:25.659Z",
       "fallbackPrice": 423.63
     },
     "KDP": {
@@ -376484,7 +376484,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "KDP",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:53.245Z",
+      "updatedAt": "2027-01-02T02:09:26.025Z",
       "fallbackPrice": 30.04
     },
     "KLAC": {
@@ -380509,7 +380509,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "KLAC",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:53.485Z",
+      "updatedAt": "2027-01-02T02:09:26.274Z",
       "fallbackPrice": 1927.63
     },
     "KHC": {
@@ -384534,7 +384534,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "KHC",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:53.674Z",
+      "updatedAt": "2027-01-02T02:09:26.508Z",
       "fallbackPrice": 24.47
     },
     "LRCX": {
@@ -388559,7 +388559,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "LRCX",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:53.879Z",
+      "updatedAt": "2027-01-02T02:09:26.745Z",
       "fallbackPrice": 318
     },
     "LIN": {
@@ -392584,7 +392584,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "LIN",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:54.087Z",
+      "updatedAt": "2027-01-02T02:09:26.993Z",
       "fallbackPrice": 501.98
     },
     "LULU": {
@@ -396609,7 +396609,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "LULU",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:54.263Z",
+      "updatedAt": "2027-01-02T02:09:27.198Z",
       "fallbackPrice": 131.33
     },
     "MAR": {
@@ -400634,7 +400634,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "MAR",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:54.467Z",
+      "updatedAt": "2027-01-02T02:09:27.429Z",
       "fallbackPrice": 385.76
     },
     "MRVL": {
@@ -404659,7 +404659,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "MRVL",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:54.660Z",
+      "updatedAt": "2027-01-02T02:09:27.735Z",
       "fallbackPrice": 204.83
     },
     "MELI": {
@@ -408684,7 +408684,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "MELI",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:54.848Z",
+      "updatedAt": "2027-01-02T02:09:27.945Z",
       "fallbackPrice": 1695.53
     },
     "META": {
@@ -412709,7 +412709,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "META",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:55.070Z",
+      "updatedAt": "2027-01-02T02:09:28.229Z",
       "fallbackPrice": 635.29
     },
     "MCHP": {
@@ -416734,7 +416734,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "MCHP",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:55.279Z",
+      "updatedAt": "2027-01-02T02:09:28.483Z",
       "fallbackPrice": 96.04
     },
     "MU": {
@@ -420759,7 +420759,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "MU",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:55.495Z",
+      "updatedAt": "2027-01-02T02:09:28.745Z",
       "fallbackPrice": 923.52
     },
     "MSFT": {
@@ -424784,7 +424784,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "MSFT",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:55.689Z",
+      "updatedAt": "2027-01-02T02:09:28.965Z",
       "fallbackPrice": 426.99
     },
     "MSTR": {
@@ -428809,7 +428809,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "MSTR",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:55.867Z",
+      "updatedAt": "2027-01-02T02:09:29.176Z",
       "fallbackPrice": 151.64
     },
     "MDLZ": {
@@ -432834,7 +432834,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "MDLZ",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:56.065Z",
+      "updatedAt": "2027-01-02T02:09:29.424Z",
       "fallbackPrice": 62.39
     },
     "MNST": {
@@ -436859,7 +436859,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "MNST",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:56.242Z",
+      "updatedAt": "2027-01-02T02:09:29.627Z",
       "fallbackPrice": 87.99
     },
     "NFLX": {
@@ -440884,7 +440884,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "NFLX",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:56.436Z",
+      "updatedAt": "2027-01-02T02:09:29.830Z",
       "fallbackPrice": 86.36
     },
     "NVDA": {
@@ -444909,7 +444909,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "NVDA",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:56.629Z",
+      "updatedAt": "2027-01-02T02:09:30.045Z",
       "fallbackPrice": 214.25
     },
     "NXPI": {
@@ -448934,7 +448934,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "NXPI",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:56.807Z",
+      "updatedAt": "2027-01-02T02:09:30.256Z",
       "fallbackPrice": 330.28
     },
     "ORLY": {
@@ -452959,7 +452959,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ORLY",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:56.998Z",
+      "updatedAt": "2027-01-02T02:09:30.458Z",
       "fallbackPrice": 89.23
     },
     "ODFL": {
@@ -456984,7 +456984,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ODFL",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:57.193Z",
+      "updatedAt": "2027-01-02T02:09:30.672Z",
       "fallbackPrice": 220.86
     },
     "ON": {
@@ -461009,7 +461009,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ON",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:57.367Z",
+      "updatedAt": "2027-01-02T02:09:30.876Z",
       "fallbackPrice": 123.77
     },
     "PCAR": {
@@ -465034,7 +465034,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "PCAR",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:57.592Z",
+      "updatedAt": "2027-01-02T02:09:31.107Z",
       "fallbackPrice": 112.22
     },
     "PLTR": {
@@ -469059,7 +469059,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "PLTR",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:57.782Z",
+      "updatedAt": "2027-01-02T02:09:31.309Z",
       "fallbackPrice": 143.34
     },
     "PANW": {
@@ -473084,7 +473084,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "PANW",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:57.972Z",
+      "updatedAt": "2027-01-02T02:09:31.511Z",
       "fallbackPrice": 257.77
     },
     "PAYX": {
@@ -477109,7 +477109,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "PAYX",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:58.170Z",
+      "updatedAt": "2027-01-02T02:09:31.767Z",
       "fallbackPrice": 95.51
     },
     "PYPL": {
@@ -481134,7 +481134,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "PYPL",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:58.378Z",
+      "updatedAt": "2027-01-02T02:09:32.000Z",
       "fallbackPrice": 44.46
     },
     "PDD": {
@@ -485159,7 +485159,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "PDD",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:58.552Z",
+      "updatedAt": "2027-01-02T02:09:32.224Z",
       "fallbackPrice": 83.03
     },
     "PEP": {
@@ -489184,7 +489184,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "PEP",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:58.824Z",
+      "updatedAt": "2027-01-02T02:09:32.458Z",
       "fallbackPrice": 146.29
     },
     "QCOM": {
@@ -493209,7 +493209,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "QCOM",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:59.023Z",
+      "updatedAt": "2027-01-02T02:09:32.677Z",
       "fallbackPrice": 243.29
     },
     "REGN": {
@@ -497234,7 +497234,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "REGN",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:59.256Z",
+      "updatedAt": "2027-01-02T02:09:32.882Z",
       "fallbackPrice": 621.52
     },
     "ROP": {
@@ -501259,7 +501259,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ROP",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:59.456Z",
+      "updatedAt": "2027-01-02T02:09:33.135Z",
       "fallbackPrice": 319.75
     },
     "ROST": {
@@ -505284,7 +505284,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ROST",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:59.670Z",
+      "updatedAt": "2027-01-02T02:09:33.359Z",
       "fallbackPrice": 227.2
     },
     "SHOP": {
@@ -509309,7 +509309,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "SHOP",
       "error": "",
-      "updatedAt": "2027-01-01T21:43:59.903Z",
+      "updatedAt": "2027-01-02T02:09:33.562Z",
       "fallbackPrice": 115.03
     },
     "SBUX": {
@@ -513334,7 +513334,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "SBUX",
       "error": "",
-      "updatedAt": "2027-01-01T21:44:00.111Z",
+      "updatedAt": "2027-01-02T02:09:33.773Z",
       "fallbackPrice": 100.75
     },
     "SNPS": {
@@ -517359,7 +517359,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "SNPS",
       "error": "",
-      "updatedAt": "2027-01-01T21:44:00.300Z",
+      "updatedAt": "2027-01-02T02:09:33.977Z",
       "fallbackPrice": 480.64
     },
     "TMUS": {
@@ -521384,7 +521384,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "TMUS",
       "error": "",
-      "updatedAt": "2027-01-01T21:44:00.534Z",
+      "updatedAt": "2027-01-02T02:09:34.186Z",
       "fallbackPrice": 189.01
     },
     "TTWO": {
@@ -525409,7 +525409,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "TTWO",
       "error": "",
-      "updatedAt": "2027-01-01T21:44:00.720Z",
+      "updatedAt": "2027-01-02T02:09:34.389Z",
       "fallbackPrice": 217.87
     },
     "TSLA": {
@@ -529434,7 +529434,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "TSLA",
       "error": "",
-      "updatedAt": "2027-01-01T21:44:00.940Z",
+      "updatedAt": "2027-01-02T02:09:34.591Z",
       "fallbackPrice": 442.1
     },
     "TXN": {
@@ -533459,7 +533459,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "TXN",
       "error": "",
-      "updatedAt": "2027-01-01T21:44:01.155Z",
+      "updatedAt": "2027-01-02T02:09:34.848Z",
       "fallbackPrice": 315.95
     },
     "TRI": {
@@ -537484,7 +537484,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "TRI",
       "error": "",
-      "updatedAt": "2027-01-01T21:44:01.356Z",
+      "updatedAt": "2027-01-02T02:09:35.070Z",
       "fallbackPrice": 84.49
     },
     "TTD": {
@@ -541509,7 +541509,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "TTD",
       "error": "",
-      "updatedAt": "2027-01-01T21:44:01.535Z",
+      "updatedAt": "2027-01-02T02:09:35.270Z",
       "fallbackPrice": 21.15
     },
     "VRSK": {
@@ -545534,7 +545534,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "VRSK",
       "error": "",
-      "updatedAt": "2027-01-01T21:44:01.720Z",
+      "updatedAt": "2027-01-02T02:09:35.489Z",
       "fallbackPrice": 172.82
     },
     "VRTX": {
@@ -549559,7 +549559,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "VRTX",
       "error": "",
-      "updatedAt": "2027-01-01T21:44:01.894Z",
+      "updatedAt": "2027-01-02T02:09:35.717Z",
       "fallbackPrice": 447.97
     },
     "WBD": {
@@ -549584,7 +549584,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "WBD",
       "error": "",
-      "updatedAt": "2027-01-01T21:44:02.092Z",
+      "updatedAt": "2027-01-02T02:09:35.917Z",
       "fallbackPrice": 27.04
     },
     "WDAY": {
@@ -553609,7 +553609,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "WDAY",
       "error": "",
-      "updatedAt": "2027-01-01T21:44:02.272Z",
+      "updatedAt": "2027-01-02T02:09:36.147Z",
       "fallbackPrice": 130.01
     },
     "XEL": {
@@ -557634,7 +557634,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "XEL",
       "error": "",
-      "updatedAt": "2027-01-01T21:44:02.488Z",
+      "updatedAt": "2027-01-02T02:09:36.388Z",
       "fallbackPrice": 79.26
     },
     "ZS": {
@@ -561659,7 +561659,7 @@
       "source": "Yahoo Finance EOD",
       "symbolUsed": "ZS",
       "error": "",
-      "updatedAt": "2027-01-01T21:44:02.683Z",
+      "updatedAt": "2027-01-02T02:09:36.591Z",
       "fallbackPrice": 130.04
     }
   }
